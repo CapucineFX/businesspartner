@@ -103,7 +103,7 @@
     .bp-nav a.is-active { border-bottom-color: var(--bp-accent); }
 
     .bp-actions { display: flex; align-items: center; gap: 10px; }
-    .bp-cta { display: inline-flex; align-items: center; gap: 8px; background: var(--bp-cta-bg); color: var(--bp-cta-fg); font-weight: 600; font-size: .85rem; border-radius: 10px; padding: 10px 18px; text-decoration: none; white-space: nowrap; transition: background .2s; }
+    .bp-cta { display: inline-flex; align-items: center; gap: 8px; background: var(--bp-fg); color: var(--bp-cta-fg); font-weight: 600; font-size: .85rem; border-radius: 10px; padding: 10px 18px; text-decoration: none; white-space: nowrap; transition: background .2s; }
     .bp-cta:hover { background: var(--bp-cta-hover); color: var(--bp-cta-fg); }
     html[data-bs-theme="light"] .bp-cta:hover { color: #fff; }
     .bp-cta svg { display: none; }
