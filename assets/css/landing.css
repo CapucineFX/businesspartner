@@ -1040,12 +1040,12 @@ p.eyebrow {
 
     /* ---------- Thème clair ---------- */
     /* À ajuster à ta charte : landing.css est pensé pour le sombre */
-    [data-bs-theme="light"] body { background: #fff; .tile .bg-art{background: #ffffff;}.bp-field{background: #fff; color: #000; border: 0.25px solid #000;}.text-slate-200{color: #091B44;}.form-card input{ border: 0.5px solid #18191d; border-radius: 6px;
-  outline: none; background: #000000;.pill {color: darkblue;}}} ; 
+    [data-bs-theme="light"] body { background: #fff; .tile .bg-art{background: #ffffff;}.bp-field{background: #fff; color: #0000001c; border: 0.25px solid #0000001c;}.text-slate-200{color: #091B44;}.form-card input{ border: 0.5px solid #18191d; border-radius: 6px;
+  outline: none; background: #000000;.pill {color: darkblue;}}.step-dot{border-color: #0000001c; color: #000;}.step-body{border: 1px solid #0000001c;}.how-step:hover .step-body {border: 1px solid #0000001c} } ; 
     [data-bs-theme="light"] .hero { background-color: #0a1630; .hero h1{color: #fff;} } /* les héros restent sombres */
     [data-bs-theme="light"] section:not(.hero) :is(h2, h3, .section-title, .bp-title) { color: #0f172a; }
     [data-bs-theme="light"] section:not(.hero) .text-light,
-    [data-bs-theme="light"] section:not(.hero) :is(.section-sub, .text-muted-bp, .tile p, .step-body p, .how-step p) { color: #475569 !important; }
+    [data-bs-theme="light"] section:not(.hero) :is(.section-sub, .text-muted-bp, .tile p, .step-body p, .how-step p) { color: #475569 !important; } 
     [data-bs-theme="light"] section:not(.hero) h3.text-white { color: #0f172a !important; }
     [data-bs-theme="light"] .tile { background: #fff; border: 1px solid rgba(15,23,42,.1); box-shadow: 0 6px 24px rgba(15,23,42,.06); }
     [data-bs-theme="light"] #cmp th, [data-bs-theme="light"] #cmp td { background: #fff; color: #0f172a; border-color: rgba(15,23,42,.1); }
