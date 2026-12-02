@@ -67,7 +67,7 @@ function tileRender() {
     <div class="tile-detail">
       <div class="td-head">
          <span class="td-num">${d.num}</span>
-        <span class="td-title">${d.title}</span>
+        <h2 class="td-title">${d.title}</h2>
       </div>
        <div class="row g-2 mb-3">
         <div class="col-lg-4 col-sm-12 mt-3">
@@ -80,8 +80,8 @@ function tileRender() {
         </div>
 
       <div class="col-lg-4 col-sm-12 mt-3">
-      <p class="td-desc">${d.desc}</p>
-      <ul class="td-list">
+      <p class="text-light">${d.desc}</p>
+      <ul class="td-list text-light">
             ${d.items.map(it => `<li>${it}</li>`).join('')}
 
       </ul>

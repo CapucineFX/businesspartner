@@ -159,11 +159,11 @@
 
 .td-head { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
 .td-num  { font-size: 2rem; font-weight: 100; color: var(--bp-blue); letter-spacing: 0.08em; }
-.td-title{ font-size: 2rem; font-weight: 700;  color: #fff; }
+.td-title{ font-size: 2rem;  color: #fff; }
 .td-desc { font-size: 0.95rem; color: rgb(255, 255, 255); line-height: 1.6; margin-bottom: 10px; }
 
 .td-list { list-style:circle; padding: 0; margin: 0 0 12px; display: flex; flex-direction: column; gap: 5px; }
-.td-list li { font-size: 0.95rem; color: rgb(255, 255, 255); display: flex; align-items: center; gap: 8px; }
+.td-list li {margin-top: 0.55rem; font-size: 16px; display: flex; align-items: center; gap: 8px; }
 .td-list li::before { content: ''; width: 5px; height: 5px; border-radius: 50%; background: #F0A500; flex-shrink: 0; }
 
 .td-nav { display: flex; justify-content: space-between; margin-bottom: 10px; }
