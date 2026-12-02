@@ -1050,3 +1050,22 @@ p.eyebrow {
     [data-bs-theme="light"] .tile { background: #fff; border: 1px solid rgba(15,23,42,.1); box-shadow: 0 6px 24px rgba(15,23,42,.06); }
     [data-bs-theme="light"] #cmp th, [data-bs-theme="light"] #cmp td { background: #fff; color: #0f172a; border-color: rgba(15,23,42,.1); }
     [data-bs-theme="light"] footer.text-light { color: #475569 !important; }
+
+
+
+    /* Désactivation de l'effet scroll sur mobile et tablette */
+@media (max-width: 1024px) {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  .reveal,
+  .js .reveal,
+  .reveal.visible,
+  .js .reveal.in {
+    opacity: 1 !important;
+    transform: none !important;
+    translate: none !important;
+    transition: none !important;
+  }
+}
