@@ -85,6 +85,7 @@
   $$('#drawer a').forEach(function (a) { a.addEventListener('click', function () { setDrawer(false); }); });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && root.classList.contains('drawer-open')) setDrawer(false); });
 
+  var heroEl = $('#hero');
   var sections = $$('main section[id]');
   var spyLinks = $$('[data-spy]');
   function spy() {
@@ -100,7 +101,7 @@
   var ticking = false;
   function onScroll() {
     if (ticking) return; ticking = true;
-    requestAnimationFrame(function () { header.classList.toggle('scrolled', window.scrollY > 8); spy(); ticking = false; });
+    requestAnimationFrame(function () { header.classList.toggle('scrolled', window.scrollY > 8); header.classList.toggle('show-aud', heroEl.getBoundingClientRect().bottom < 120); spy(); ticking = false; });
   }
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll, { passive: true });

@@ -202,7 +202,8 @@ html[data-audience="partenaire"] { --aud: var(--partner); --aud-ink: var(--accen
 .aud-switch button[aria-pressed="true"] { background: var(--aud, var(--blue)); color: #fff; }
 html[data-audience="partenaire"] .aud-switch button[aria-pressed="true"] { color: #1a1204; }
 [data-bs-theme="dark"] .aud-switch button[aria-pressed="true"] { color: #0B1A40; }
-.bp-subbar { padding-bottom: .5rem; }
+.bp-subbar { max-height: 0; overflow: hidden; padding-bottom: 0; transition: max-height .3s ease, padding .3s ease; }
+.bp-header.show-aud .bp-subbar { max-height: 64px; padding-bottom: .5rem; }
 .bp-subbar .aud-switch { display: flex; width: 100%; }
 .bp-subbar .aud-switch button { flex: 1; padding: .4rem .5rem; font-size: .9rem; }
 
@@ -552,7 +553,7 @@ select.bp-field option { background: var(--surface); color: var(--ink); }
 
 /* ---------- 17. RESPONSIVE ---------- */
 @media (max-width: 991.98px) {
-  :root { --hh: 112px; }
+  :root { --hh: 70px; }
   .bp-header__inner { height: 62px; }
   .brand img { height: 34px; }
   .tile { min-height: 240px; }
