@@ -90,14 +90,14 @@ function tileRender() {
 
       <div class="col-lg-4 col-sm-12 mt-3">
            <div class="solution">
-      <h4 class="d-flex align-items-center mb-2"><span class="gear"><i class="bi bi-gear"></i></span> Notre solution</h4>
+      <h4 class="d-flex align-items-center mb-2">Notre solution</h4>
         <ul class="td-list">
           <li> Des solutions flexibles et sur mesure</li>
           <li> Une intégration simple et rapide</li>
           <li> Un accompagnement expert</li>
           <li> Un suivi sur le long terme</li>
         </ul>
-            <button class="btn-study">Demander une étude <i class="bi bi-arrow-right"></i></button>
+            <button class="btn btn-primary">Demander une étude <i class="bi bi-arrow-right"></i></button>
           </div>
       </div>
       </div>

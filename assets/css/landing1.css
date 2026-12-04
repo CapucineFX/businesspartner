@@ -12,12 +12,16 @@
       /* Bleus foncés (profondeur) */
       --bp-bg: #060d1c;
       --bp-bg-2: #0b1730;
+
+
+
       /* Noms historiques conservés */
       --bp-blue: var(--bp-primary-light);
       --bp-blue-dark: var(--bp-primary);
       --bp-border: rgba(68, 151, 228, .35);
       --bp-text-muted: #aab4c8;
       --white: #fff;
+      
       /* Variables déjà utilisées plus bas mais jamais définies (d'où des titres tantôt bleus, tantôt blancs) */
       --blue: var(--bp-blue);
       --orange: var(--bp-secondary);
@@ -115,7 +119,7 @@
 
 
 section{
-  padding: 33px 0px;
+  padding: 110px 0px;
 }
 p.eyebrow {
     letter-spacing: 2px;
@@ -327,6 +331,25 @@ p.eyebrow {
     }
     .tile.active .plus { background: var(--bp-primary); border-color: var(--bp-blue); }
  
+
+/* SECTION POURQUOI BP*/
+/* Equipment list */
+.eq-list { display:flex; flex-direction:column; gap:0.75rem; }
+.eq-item {
+  display:flex; align-items:flex-start; gap:12px;
+  padding:1rem 1.25rem; border-radius:10px;
+   border:1px solid var(--border);
+  transition:border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+}
+.eq-item:hover { border-color:var(--blue); box-shadow:0 4px 16px rgba(26,86,196,0.1); transform:translateX(4px); }
+.eq-icon { font-size:1.3rem; flex-shrink:0; margin-top:2px; }
+.eq-body h4 { font-size:0.85rem; font-weight:700; color:var(--navy); margin-bottom:2px; }
+.eq-body p { font-size:0.78rem; color:var(--gray); line-height:1.55; }
+ 
+
+
+
+
 /* ═══════════════════════════════════
    SECTION UTILITY
 ═══════════════════════════════════ */
@@ -1027,7 +1050,6 @@ p.eyebrow {
 /* light/dark */
 
    html { scroll-behavior: smooth; }
-    main [id] { scroll-margin-top: 80px; } /* compense la hauteur du header fixe */
     .visual-showcase-card { min-height: 340px; background-size: cover; background-position: center; border-radius: 10px; }
     .glow { position: absolute; width: 16rem; height: 16rem; border-radius: 50%; filter: blur(60px); pointer-events: none; }
     .glow-tr { top: -4rem; right: -4rem; background: rgba(0, 81, 159, .55); }
@@ -1047,7 +1069,7 @@ p.eyebrow {
     .js .reveal { opacity: 0; translate: 0 36px; transition: opacity .7s ease, translate .7s ease; }
     .js .reveal.in { opacity: 1; translate: 0 0; }
     @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
+      html
       .js .reveal { opacity: 1; translate: 0 0; transition: none; }
     }
 
@@ -1056,7 +1078,7 @@ p.eyebrow {
 
     /* ---------- Thème clair ---------- */
     /* À ajuster à ta charte : landing.css est pensé pour le sombre */
-    [data-bs-theme="light"] body { background: #fff; .tile .bg-art{background: #ffffff;}.bp-field{background: #fff; color: #000; border: 0.25px solid #000;}.text-slate-200{color: #091B44;}.form-card input{ border: 0.5px solid #18191d; border-radius: 6px;
+    [data-bs-theme="light"] body { background: #fff; .tile .bg-art{background: #ffffff;}.bp-field{ color: #000; border: 0.25px solid #000;}.text-slate-200{color: #091B44;}.form-card input{ border: 0.5px solid #18191d; border-radius: 6px;
   outline: none; background: #000000;.pill {color: darkblue;}}} ; 
     [data-bs-theme="light"] .hero { background-color: #0a1630; .hero h1{color: #fff;} } /* les héros restent sombres */
     [data-bs-theme="light"] section:not(.hero) :is(h2, h3, .section-title, .bp-title) { color: #0f172a; }

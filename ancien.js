@@ -39,17 +39,7 @@
           let timer;
 
 
-          window.addEventListener('scroll', () => {
-              if (window.scrollY > 0) {
-                  clearTimeout(timer);
-                  timer = setTimeout(() => {
-                      header.classList.add('header-color');
-                  }, 0);
-              } else {
-                  clearTimeout(timer);
-                  header.classList.remove('header-color');
-              }
-          });
+  
 
           
 

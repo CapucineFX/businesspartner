@@ -14,12 +14,20 @@
       font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
     }
 
+    h1{
+    font-weight: 700;
+    font-size: clamp(2rem, 4vw, 3rem);
+    line-height: 1.1;
+    }
+
     p {
     font-size: 16px;
     line-height: 1.4rem;
     font-family: opensans, sans-serif;
     font-weight: 300;
 }
+
+
 .trust-pills{
   display:flex;gap:16px;justify-content:initial;
   flex-wrap:wrap;margin-top:20px;
@@ -99,7 +107,7 @@
 
 
 section{
-  padding: 33px 0px;
+  padding: 110px 0px;
 }
 p.eyebrow {
     letter-spacing: 2px;
@@ -394,6 +402,23 @@ p.eyebrow {
   background: rgba(26, 86, 196, 0.38); color: var(--blue);
   font-size: 0.7rem; font-weight: 600; padding: 2px 10px; border-radius: 20px;
 }
+
+/* Equipment list */
+.eq-list { display:flex; flex-direction:column; gap:0.75rem; }
+.eq-item {
+  display:flex; align-items:flex-start; gap:12px;
+  padding:1rem 1.25rem; border-radius:10px;
+  background:var(--white); border:1px solid var(--border);
+  transition:border-color 0.25s, box-shadow 0.25s, transform 0.25s;
+}
+.banner-section:nth-child(even) .eq-item { background:var(--white); }
+.eq-item:hover { border-color:var(--blue); box-shadow:0 4px 16px rgba(26,86,196,0.1); transform:translateX(4px); }
+.eq-icon { font-size:1.3rem; flex-shrink:0; margin-top:2px; }
+.eq-body h4 { font-size:0.85rem; font-weight:700; color:var(--navy); margin-bottom:2px; }
+.eq-body p { font-size:0.78rem; color:var(--gray); line-height:1.55; }
+ 
+
+
 
 /* ─── AVANTAGES ─── */
 .s-avantages { background: var(--navy); }
