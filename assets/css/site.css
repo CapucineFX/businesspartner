@@ -14,13 +14,12 @@
   --gray: #6B7280;
   --dark: #0D1B3E;
   --text: #1C2A4A;
-  --medical: #0E9C8C;
+  --medical: #006341;
   --informatique: #2c4cf0;
   --industrie: #b8651a;
-  --automobile: #d6293c;
-  --logistique: #c9731f;
-  --robotique: #6a4cf0;
-  --sante: #0E9C8C;
+  --logistique: #f39641;
+  --robotique: #942600;
+  --sante: #006341;
 
   --radius: 18px;
   --font: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
