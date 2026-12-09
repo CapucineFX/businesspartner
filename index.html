@@ -3,50 +3,40 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Business Partners | Leasing professionnel pour entreprises et partenaires</title>
-  <meta name="description" content="Business Partners, 30 ans d'expertise en leasing B2B. Financez vos équipements professionnels ou proposez une solution de financement à vos clients. France, UE, Royaume-Uni.">
-  <meta property="og:title" content="Business Partners | Leasing professionnel">
-  <meta property="og:description" content="Le leasing professionnel, pensé pour vos ambitions. Réponse de financement en moins de 24h.">
+  <title>Business Partners | Financez vos équipements professionnels</title>
+  <meta name="description" content="Business Partners accompagne les entreprises dans le financement locatif de leurs équipements professionnels : logistique, robotique, santé et défibrillateurs, informatique.">
+  <meta name="theme-color" content="#0B1E48">
+  <meta property="og:title" content="Business Partners | Financez vos équipements professionnels">
+  <meta property="og:description" content="Des solutions de location financière pensées pour votre entreprise.">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Business Partners">
+  <link rel="icon" href="./assets/img/logo.svg" type="image/svg+xml">
 
-  <!-- Thème + profil appliqués avant le premier rendu (évite le flash) -->
-  <script>
-    (function () {
-      var r = document.documentElement, t, a;
-      try { t = localStorage.getItem('bp-theme'); a = localStorage.getItem('bp-aud'); } catch (e) {}
-      if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
-      if (location.hash === '#partenaire') a = 'partenaire';
-      if (location.hash === '#client') a = 'client';
-      r.setAttribute('data-bs-theme', t);
-      r.setAttribute('data-audience', a === 'partenaire' ? 'partenaire' : 'client');
-      r.classList.add('js');
-    })();
-  </script>
+  <script src="./assets/js/theme-init.js"></script>
 
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="./assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
   <link rel="stylesheet" href="./assets/css/site.css">
 </head>
 <body id="top">
 
-<!-- ============================ HEADER ============================ -->
+<!-- Header -->
 <header class="bp-header" id="bp-header">
   <div class="container bp-header__inner">
     <a class="brand" href="#top" aria-label="Business Partners, accueil">
       <img class="logo-color" src="./assets/img/logo.svg" alt="Business Partners" width="150" height="43">
-      <img class="logo-white" src="./assets/img/logo-blanc.svg" alt="" width="163" height="54" aria-hidden="true">
+      <img class="logo-white" src="./assets/img/logo-blanc.svg" alt="" width="150" height="43" aria-hidden="true">
     </a>
 
     <nav aria-label="Navigation principale" class="d-none d-lg-block">
       <ul class="bp-nav">
         <li><a href="#location" data-spy="location">Location financière</a></li>
-        <li data-for="partenaire"><a href="#pourquoi-leasing" data-spy="pourquoi-leasing pour-qui interets">Le leasing</a></li>
+        <li data-for="partenaire"><a href="#profil" data-spy="profil actifs">Le leasing</a></li>
         <li><a href="#secteurs" data-spy="secteurs">Secteurs</a></li>
         <li><a href="#pourquoi" data-spy="pourquoi"><span data-for="client">Pourquoi nous</span><span data-for="partenaire">À propos</span></a></li>
-        <li><a href="#fonctionnement" data-spy="fonctionnement comparatif">Fonctionnement</a></li>
+        <li><a href="#fonctionnement" data-spy="comparatif avantages fonctionnement">Fonctionnement</a></li>
       </ul>
     </nav>
 
@@ -56,17 +46,16 @@
         <button type="button" data-aud-set="partenaire" aria-pressed="false">Partenaire</button>
       </div>
       <button id="theme-btn" class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Changer de thème">
-        <span class="thumb"><i class="bi bi-moon-stars-fill"></i><i class="bi bi-sun-fill"></i></span>
+        <span class="thumb"><i class="bi bi-moon-stars-fill" aria-hidden="true"></i><i class="bi bi-sun-fill" aria-hidden="true"></i></span>
       </button>
       <a class="btn-header d-none d-lg-inline-flex" href="#contact" data-spy="contact">Contact</a>
-      <button class="nav-toggle d-lg-none" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer"><i class="bi bi-list"></i></button>
+      <button class="nav-toggle d-lg-none" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer"><i class="bi bi-list" aria-hidden="true"></i></button>
     </div>
   </div>
-  <!-- Mobile : le choix client / partenaire reste toujours visible -->
   <div class="container bp-subbar d-lg-none">
     <div class="aud-switch" role="group" aria-label="Je suis">
-      <button type="button" data-aud-set="client" aria-pressed="true"><i class="bi bi-buildings"></i> Client</button>
-      <button type="button" data-aud-set="partenaire" aria-pressed="false"><i class="bi bi-people-fill"></i> Partenaire</button>
+      <button type="button" data-aud-set="client" aria-pressed="true"><i class="bi bi-buildings" aria-hidden="true"></i> Client</button>
+      <button type="button" data-aud-set="partenaire" aria-pressed="false"><i class="bi bi-people-fill" aria-hidden="true"></i> Partenaire</button>
     </div>
   </div>
 </header>
@@ -75,45 +64,61 @@
 <aside class="bp-drawer" id="drawer" aria-label="Menu" aria-hidden="true">
   <div class="bp-drawer__head">
     <span class="fw-bold">Menu</span>
-    <button type="button" class="nav-toggle" data-close aria-label="Fermer le menu"><i class="bi bi-x-lg"></i></button>
+    <button type="button" class="nav-toggle" data-close aria-label="Fermer le menu"><i class="bi bi-x-lg" aria-hidden="true"></i></button>
   </div>
   <nav aria-label="Menu mobile">
     <a class="bp-drawer__link" href="#location" data-spy="location">Location financière</a>
-    <a class="bp-drawer__link" data-for="partenaire" href="#pourquoi-leasing" data-spy="pourquoi-leasing pour-qui interets">Pourquoi le leasing</a>
+    <a class="bp-drawer__link" data-for="partenaire" href="#profil" data-spy="profil actifs">Le leasing</a>
     <a class="bp-drawer__link" href="#secteurs" data-spy="secteurs">Secteurs</a>
-    <a class="bp-drawer__link" href="#pourquoi" data-spy="pourquoi"><span data-for="client">Pourquoi nous</span><span data-for="partenaire">Qui sommes-nous</span></a>
-    <a class="bp-drawer__link" href="#fonctionnement" data-spy="fonctionnement comparatif">Fonctionnement</a>
+    <a class="bp-drawer__link" href="#pourquoi" data-spy="pourquoi"><span data-for="client">Pourquoi nous</span><span data-for="partenaire">À propos</span></a>
+    <a class="bp-drawer__link" href="#fonctionnement" data-spy="comparatif avantages fonctionnement">Fonctionnement</a>
   </nav>
-  <a class="btn-bp w-100 mt-4" href="#contact">Nous contacter <i class="bi bi-arrow-right"></i></a>
+  <a class="btn-bp w-100 mt-4" href="#contact">Nous contacter <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
 </aside>
 
 <main>
 
-<!-- ============================ HERO ============================ -->
+<!-- Hero -->
 <section class="hero" id="hero">
   <div class="hero-blob b1"></div><div class="hero-blob b2"></div><div class="hero-blob b3"></div>
   <div class="container">
     <div class="row align-items-center g-5">
       <div class="col-lg-7">
         <p class="eyebrow hero-in" style="--d:0ms">30 ans d'expertise</p>
-        <h1 class="hero-in" style="--d:100ms">Le leasing professionnel,<br>pensé pour vos <span class="rot-wrap"><span class="rot" id="rot" data-words-client="ambitions|projets|équipements|investissements" data-words-partenaire="ambitions|clients|ventes|projets">ambitions</span></span>.</h1>
-        <p class="lead-text hero-in" style="--d:200ms" data-for="client">Nous accompagnons les entreprises avec des solutions de location financière adaptées, dans une logique de performance et de développement durable.</p>
-        <p class="lead-text hero-in" style="--d:200ms" data-for="partenaire">Nous accompagnons nos partenaires fournisseurs : proposez à vos clients une solution de location financière clé en main et concrétisez plus de ventes.</p>
+
+        <div data-for="client">
+          <h1 class="hero-in" style="--d:100ms">Financez vos équipements professionnels.</h1>
+          <p class="hero-accroche hero-in" style="--d:160ms">Des solutions pensées pour votre entreprise.</p>
+          <p class="lead-text hero-in" style="--d:200ms">Business Partners vous accompagne dans le financement locatif de vos équipements, avec des solutions adaptées à vos besoins et à vos projets de développement.</p>
+          <div class="hero-ctas hero-in" style="--d:260ms">
+            <a href="#contact" class="btn-bp">Parlons de votre projet <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a href="#location" class="btn-ghost">Découvrir nos solutions</a>
+          </div>
+        </div>
+
+        <div data-for="partenaire">
+          <h1 class="hero-in h1-long" style="--d:100ms">Spécialiste du financement d'actifs technologiques et industriels.</h1>
+          <p class="lead-text hero-in" style="--d:200ms">Nous accompagnons nos partenaires fournisseurs : proposez à vos clients une solution de location financière clé en main et concrétisez plus de ventes.</p>
+          <div class="hero-ctas hero-in" style="--d:260ms">
+            <a href="#contact" class="btn-bp">Devenir partenaire <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            <a href="#profil" class="btn-ghost">Découvrir nos solutions</a>
+          </div>
+        </div>
 
         <p class="aud-label hero-in" style="--d:300ms">Choisissez votre profil</p>
         <div class="row g-3 hero-in" style="--d:380ms">
           <div class="col-md-6">
             <button type="button" class="aud-card" data-aud-set="client" aria-pressed="true">
-              <span class="aud-ico"><i class="bi bi-buildings"></i></span>
+              <span class="aud-ico"><i class="bi bi-buildings" aria-hidden="true"></i></span>
               <span><strong>Je suis un client</strong><small>Je finance mes équipements professionnels</small></span>
-              <i class="bi bi-arrow-right arrow"></i>
+              <i class="bi bi-arrow-right arrow" aria-hidden="true"></i>
             </button>
           </div>
           <div class="col-md-6">
             <button type="button" class="aud-card" data-aud-set="partenaire" aria-pressed="false">
-              <span class="aud-ico"><i class="bi bi-people-fill"></i></span>
+              <span class="aud-ico"><i class="bi bi-people-fill" aria-hidden="true"></i></span>
               <span><strong>Je suis un partenaire</strong><small>Je propose le financement à mes clients</small></span>
-              <i class="bi bi-arrow-right arrow"></i>
+              <i class="bi bi-arrow-right arrow" aria-hidden="true"></i>
             </button>
           </div>
         </div>
@@ -125,11 +130,11 @@
           <div class="orbit-track">
             <span class="orbit-item" style="--a:0deg"><i class="bi bi-laptop"></i></span>
             <span class="orbit-item" style="--a:90deg"><i class="bi bi-heart-pulse"></i></span>
-            <span class="orbit-item" style="--a:180deg"><i class="bi bi-gear-wide-connected"></i></span>
+            <span class="orbit-item" style="--a:180deg"><i class="bi bi-robot"></i></span>
             <span class="orbit-item" style="--a:270deg"><i class="bi bi-truck"></i></span>
           </div>
-          <div class="orbit-core"><img src="./assets/img/logo-blanc.svg" alt="" width="120"></div>
-          <span class="chip c1"><i class="bi bi-lightning-charge-fill"></i> Réponse &lt; 24h</span>
+          <div class="orbit-core"><img src="./assets/img/logo-blanc.svg" alt="" width="120" height="34"></div>
+          <span class="chip c1"><i class="bi bi-sliders"></i> Solutions sur-mesure</span>
           <span class="chip c2"><i class="bi bi-patch-check-fill"></i> 30 ans d'expertise</span>
           <span class="chip c3"><i class="bi bi-globe-europe-africa"></i> France · UE · UK</span>
         </div>
@@ -146,44 +151,31 @@
   </div>
 </section>
 
-<!-- ============================ PROFIL : contenu client / partenaire ============================ -->
-<section id="profil" class="section-pad bg-alt">
+<!-- Avantages (partenaire) -->
+<section id="profil" class="section-pad bg-alt" data-for="partenaire">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <div data-for="client">
-          <span class="profil-badge"><i class="bi bi-buildings"></i> Espace client</span>
-          <h2 class="section-title">Financez vos équipements, <span class="hl">préservez votre trésorerie.</span></h2>
-          <p class="section-sub">Vous choisissez le matériel et le fournisseur, nous structurons le financement et vous accompagnons de la demande à la mise en service.</p>
-          <a href="#contact" class="btn-bp mt-3" data-aud-set="client">Demander une étude <i class="bi bi-arrow-right"></i></a>
-        </div>
-        <div data-for="partenaire">
-          <span class="profil-badge"><i class="bi bi-people-fill"></i> Espace partenaire</span>
-          <h2 class="section-title">Proposez le leasing à vos clients, <span class="hl">concrétisez plus de ventes.</span></h2>
-          <p class="section-sub">Intégrez une solution de financement locative à votre offre commerciale. Nous gérons l'étude, le financement et l'administratif.</p>
-          <a href="#contact" class="btn-bp mt-3" data-aud-set="partenaire">Devenir partenaire <i class="bi bi-arrow-right"></i></a>
-        </div>
+        <span class="profil-badge"><i class="bi bi-people-fill" aria-hidden="true"></i> Espace partenaire</span>
+        <h2 class="section-title">Proposez le leasing à vos clients, <span class="hl">concrétisez plus de ventes.</span></h2>
+        <p class="section-sub">Intégrez une solution de financement locative à votre offre commerciale. Nous gérons l'étude, le financement et l'administratif.</p>
+        <a href="#contact" class="btn-bp mt-3" data-aud-set="partenaire">Devenir partenaire <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
       </div>
 
       <div class="col-lg-7">
-        <div class="row g-3 swipe-m" data-for="client">
-          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-lightning-charge"></i></div><h3>Réponse en moins de 24h</h3><p>Analyse de dossier rapide pour ne pas retarder votre projet.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-hand-index-thumb"></i></div><h3>Libre choix du matériel</h3><p>Vous sélectionnez l'équipement et votre fournisseur.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-graph-up-arrow"></i></div><h3>Loyers fixes et déductibles</h3><p>Des mensualités prévisibles, entièrement déductibles fiscalement.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-person-check"></i></div><h3>Un interlocuteur unique</h3><p>Un suivi dédié de votre dossier, du début à la fin du contrat.</p></div></div>
-        </div>
-        <div class="row g-3 swipe-m" data-for="partenaire">
-          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-box-seam"></i></div><h3>Une offre de financement clé en main</h3><p>Ajoutez le leasing à votre catalogue sans changer votre façon de vendre.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-lightning-charge"></i></div><h3>Des réponses en moins de 24h</h3><p>Vos clients obtiennent vite une décision de financement.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-cash-coin"></i></div><h3>Un règlement simplifié</h3><p>Nous achetons le matériel auprès de vous : la vente est financée dès le départ.</p></div></div>
-          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-headset"></i></div><h3>Un interlocuteur dédié</h3><p>Une équipe à vos côtés pour accompagner chacun de vos dossiers.</p></div></div>
+        <div class="row g-3 swipe-m">
+          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-piggy-bank" aria-hidden="true"></i></div><h3>Trésorerie préservée</h3><p>Aucune avance de capital. Vos liquidités restent disponibles pour votre cœur de métier, votre stock ou vos opportunités de croissance.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-percent" aria-hidden="true"></i></div><h3>Fiscalité optimisée</h3><p>Les loyers sont des charges d'exploitation déductibles à 100 %. La TVA est récupérable. Résultat : votre impôt sur les sociétés diminue.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-arrow-repeat" aria-hidden="true"></i></div><h3>Zéro obsolescence</h3><p>À chaque fin de contrat, renouvelez vos équipements. Vous accédez toujours aux technologies les plus récentes sans subir la dépréciation.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-calendar-check" aria-hidden="true"></i></div><h3>Budget maîtrisé</h3><p>Des mensualités fixes sur toute la durée du contrat. Pas de mauvaise surprise : vous budgétisez avec précision, sans dépense imprévue.</p></div></div>
+          <div class="col-sm-6 reveal"><div class="card-bp profil-card"><div class="ico"><i class="bi bi-recycle" aria-hidden="true"></i></div><h3>Démarche RSE</h3><p>En fin de contrat, les équipements sont reconditionnés ou recyclés. Le leasing favorise l'économie circulaire et réduit votre empreinte carbone.</p></div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============================ LOCATION FINANCIÈRE ============================ -->
+<!-- Location financière -->
 <section id="location" class="section-pad band on-navy">
   <div class="container">
     <div class="row g-5 align-items-center">
@@ -191,160 +183,181 @@
         <span class="eyebrow">La location financière</span>
         <h2>Une solution <span class="hl">qui s'adapte à vos besoins.</span></h2>
         <p class="location-lead" data-for="client">Chaque entreprise a ses propres exigences en matière d'équipement. La location financière vous permet de disposer du matériel nécessaire à votre activité, <em>sans mobiliser immédiatement le montant total de son acquisition.</em></p>
+        <p class="location-more" data-for="client">Business Partners étudie les caractéristiques de votre projet afin de définir des conditions de location adaptées à votre situation.</p>
         <p class="location-lead" data-for="partenaire">Chacun de vos clients a ses propres exigences en matière d'équipement. La location financière leur permet de disposer du matériel que vous proposez, <em>sans mobiliser immédiatement le montant total de son acquisition.</em></p>
-        <p class="location-more">Business Partners étudie les caractéristiques de chaque projet afin de définir des conditions de location adaptées à la situation.</p>
+        <p class="location-more" data-for="partenaire">Business Partners étudie les caractéristiques de chaque projet afin de définir des conditions de location adaptées à la situation de votre client.</p>
       </div>
       <div class="col-lg-5">
         <div class="d-grid gap-3">
-          <div class="key-point reveal"><span class="tick">✓</span><div><strong>Trésorerie préservée</strong><span>Aucune avance de capital</span></div></div>
-          <div class="key-point reveal"><span class="tick">✓</span><div><strong>Conditions sur-mesure</strong><span>Durée et loyers ajustés</span></div></div>
-          <div class="key-point reveal"><span class="tick">✓</span><div><strong>Accompagnement dédié</strong><span>Interlocuteur unique</span></div></div>
+          <div class="key-point reveal"><span class="tick" aria-hidden="true">✓</span><div><h3>Votre matériel</h3><span>Les équipements identifiés pour votre activité.</span></div></div>
+          <div class="key-point reveal"><span class="tick" aria-hidden="true">✓</span><div><h3>Une durée définie</h3><span>Une période de location précisée au contrat.</span></div></div>
+          <div class="key-point reveal"><span class="tick" aria-hidden="true">✓</span><div><h3>Des loyers établis</h3><span>Un montant et une périodicité fixés contractuellement.</span></div></div>
+          <div class="key-point reveal"><span class="tick" aria-hidden="true">✓</span><div><h3>Un cadre clair</h3><span>Des engagements formalisés avant la mise en location.</span></div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============================ PARTENAIRE : pourquoi le leasing / pour qui / intérêts ============================ -->
-<section id="pourquoi-leasing" class="section-pad" data-for="partenaire">
-  <div class="container">
-    <div class="reveal">
-      <span class="eyebrow">Pour vos clients</span>
-      <h2 class="section-title">Pourquoi <span class="hl">le leasing ?</span></h2>
-      <p class="section-sub mb-4">Les raisons qui poussent les entreprises à louer plutôt qu'acheter.</p>
-    </div>
-    <div class="row g-3 row-cols-1 row-cols-md-2 row-cols-lg-3 swipe-m">
-      <div class="col reveal"><div class="stat-card"><div class="stat-top"><b data-count="97">97</b><small>%</small></div><p>se protéger contre l'obsolescence</p><div class="bar"><i style="--p:97%"></i></div></div></div>
-      <div class="col reveal"><div class="stat-card"><div class="stat-top"><b data-count="76">76</b><small>%</small></div><p>libérer le capital (core business)</p><div class="bar"><i style="--p:76%"></i></div></div></div>
-      <div class="col reveal"><div class="stat-card"><div class="stat-top"><b data-count="75">75</b><small>%</small></div><p>discipliner le renouvellement</p><div class="bar"><i style="--p:75%"></i></div></div></div>
-      <div class="col reveal"><div class="stat-card"><div class="stat-top"><b data-count="73">73</b><small>%</small></div><p>assurer un meilleur équilibre cost/benefit</p><div class="bar"><i style="--p:73%"></i></div></div></div>
-      <div class="col reveal"><div class="stat-card"><div class="stat-top"><b data-count="73">73</b><small>%</small></div><p>respecter les normes environnementales</p><div class="bar"><i style="--p:73%"></i></div></div></div>
-    </div>
-  </div>
-</section>
-
-<section id="pour-qui" class="section-pad bg-alt" data-for="partenaire">
+<!-- Actifs financés (partenaire) -->
+<section id="actifs" class="section-pad" data-for="partenaire">
   <div class="container">
     <div class="row g-5 align-items-center">
       <div class="col-lg-5 reveal">
-        <span class="eyebrow">Votre marché</span>
-        <h2 class="section-title">Pour <span class="hl">qui ?</span></h2>
+        <span class="eyebrow">Spécialiste du financement d'actifs</span>
+        <h2 class="section-title">Les actifs <span class="hl">financés.</span></h2>
         <ul class="check-list" style="--c: var(--partner)">
-          <li>Grandes entreprises et ETI</li>
-          <li><strong>La majeure partie de votre cible !</strong></li>
+          <li>Financement de l'intégralité du projet</li>
+          <li>Indépendance vis-à-vis des banques et des constructeurs</li>
+          <li>La garantie des meilleures conditions financières</li>
+          <li>La garantie d'un financement multimarques</li>
         </ul>
       </div>
       <div class="col-lg-7">
-        <div class="row g-3 swipe-m">
-          <div class="col-sm-4 reveal"><div class="stat-card text-center"><div class="stat-top justify-content-center"><b data-count="100">100</b><small>%</small></div><p>du CAC40 utilisent le leasing</p></div></div>
-          <div class="col-sm-4 reveal"><div class="stat-card text-center"><div class="stat-top justify-content-center"><b data-count="60">60</b><small>%</small></div><p>des PME / TPE</p></div></div>
-          <div class="col-sm-4 reveal"><div class="stat-card text-center"><div class="stat-top justify-content-center"><b data-count="60">60</b><small>%</small></div><p>des décisions IT sont analysées lease/buy</p></div></div>
+        <div class="row g-3 row-cols-1 row-cols-sm-2 asset-grid">
+          <div class="col reveal"><div class="asset"><i class="bi bi-display" aria-hidden="true"></i><span>Informatique et technologies d'affichage</span></div></div>
+          <div class="col reveal"><div class="asset"><i class="bi bi-boxes" aria-hidden="true"></i><span>Matériels, logiciels et services associés</span></div></div>
+          <div class="col reveal"><div class="asset"><i class="bi bi-camera-video" aria-hidden="true"></i><span>Télécoms et visioconférence</span></div></div>
+          <div class="col reveal"><div class="asset"><i class="bi bi-speedometer2" aria-hidden="true"></i><span>Équipements de test et mesure</span></div></div>
+          <div class="col reveal"><div class="asset"><i class="bi bi-cone-striped" aria-hidden="true"></i><span>Équipements BTP</span></div></div>
+          <div class="col reveal"><div class="asset"><i class="bi bi-tools" aria-hidden="true"></i><span>Machines-outils</span></div></div>
+          <div class="col reveal"><div class="asset"><i class="bi bi-lamp" aria-hidden="true"></i><span>Mobilier de bureau</span></div></div>
+          <div class="col reveal"><div class="asset"><i class="bi bi-code-square" aria-hidden="true"></i><span>100 % logiciels et services</span></div></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="interets" class="section-pad" data-for="partenaire">
-  <div class="container">
-    <div class="reveal">
-      <span class="eyebrow">Pour vous</span>
-      <h2 class="section-title">Quels intérêts <span class="hl">commerciaux ?</span></h2>
-    </div>
-    <div class="row g-3 row-cols-1 row-cols-md-2 row-cols-lg-3 mt-2 swipe-m">
-      <div class="col reveal"><div class="card-bp interest"><span class="n">1</span><h3>Augmenter le ticket moyen des ventes</h3></div></div>
-      <div class="col reveal"><div class="card-bp interest"><span class="n">2</span><h3>Délais de paiement raccourcis</h3></div></div>
-      <div class="col reveal"><div class="card-bp interest"><span class="n">3</span><h3>Sécurité des paiements</h3></div></div>
-      <div class="col reveal"><div class="card-bp interest"><span class="n">4</span><h3>Intégration des services</h3></div></div>
-      <div class="col reveal"><div class="card-bp interest"><span class="n">5</span><h3>Accélération des cycles de vente</h3></div></div>
-      <div class="col reveal"><div class="card-bp interest"><span class="n">6</span><h3>Fidélisation et récurrence programmée</h3></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================ SECTEURS ============================ -->
+<!-- Secteurs -->
 <section id="secteurs" class="section-pad">
   <div class="container">
     <div class="reveal">
       <span class="eyebrow">Nos domaines d'expertise</span>
-      <h2 class="section-title">Des équipements <span class="hl">de tous les secteurs.</span></h2>
-      <p class="section-sub mb-4">Informatique, médical, industriel, automobile : tout actif professionnel est éligible.</p>
+      <h2 class="section-title">Des solutions adaptées <span class="hl">à votre secteur.</span></h2>
+      <p class="section-sub mb-4" data-for="client">Business Partners accompagne les entreprises dans le financement locatif de leurs équipements dans quatre domaines d'activité. Explorez les solutions correspondant à votre secteur pour découvrir les matériels concernés.</p>
+      <p class="section-sub mb-4" data-for="partenaire">Business Partners accompagne les entreprises dans le financement locatif de leurs équipements dans quatre domaines d'activité. Explorez les solutions correspondant au secteur de vos clients pour découvrir les matériels concernés.</p>
     </div>
 
     <div class="row g-3 reveal swipe-m">
       <div class="col-6 col-lg-3">
-        <button type="button" class="tile" style="--c: var(--informatique)" aria-controls="sp-informatique" aria-expanded="false">
-          <i class="bi bi-laptop tile-icon"></i><span class="num">01</span><h3>Informatique</h3><p>Postes, serveurs, réseaux.</p><span class="plus"><i class="bi bi-plus-lg"></i></span>
-        </button>
+        <div class="tile" style="--c: var(--logistique)">
+          <img class="tile-img" src="./assets/img/secteurs/logistique.jpg" alt="" width="597" height="800" loading="lazy">
+          <span class="num">01</span><h3>Logistique</h3><p>Manutention et activités logistiques.</p>
+          <button type="button" class="tile-btn plus" aria-controls="sp-logistique" aria-expanded="false" aria-label="Voir le secteur Logistique"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        </div>
       </div>
       <div class="col-6 col-lg-3">
-        <button type="button" class="tile" style="--c: var(--medical)" aria-controls="sp-medical" aria-expanded="false">
-          <i class="bi bi-heart-pulse tile-icon"></i><span class="num">02</span><h3>Médical</h3><p>Santé, diagnostic, soins.</p><span class="plus"><i class="bi bi-plus-lg"></i></span>
-        </button>
+        <div class="tile" style="--c: var(--robotique)">
+          <img class="tile-img" src="./assets/img/secteurs/robotique.jpg" alt="" width="597" height="800" loading="lazy">
+          <span class="num">02</span><h3>Robotique</h3><p>Équipement robotisé et automatisation.</p>
+          <button type="button" class="tile-btn plus" aria-controls="sp-robotique" aria-expanded="false" aria-label="Voir le secteur Robotique"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        </div>
       </div>
       <div class="col-6 col-lg-3">
-        <button type="button" class="tile" style="--c: var(--industrie)" aria-controls="sp-industrie" aria-expanded="false">
-          <i class="bi bi-gear-wide-connected tile-icon"></i><span class="num">03</span><h3>Industrie</h3><p>Machines, production, robotique.</p><span class="plus"><i class="bi bi-plus-lg"></i></span>
-        </button>
+        <div class="tile" style="--c: var(--sante)">
+          <img class="tile-img" src="./assets/img/secteurs/sante-defibrillateurs.jpg" alt="" width="597" height="800" loading="lazy">
+          <span class="num">03</span><h3>Santé &amp; Défibrillateurs</h3><p>Défibrillateurs et équipements associés.</p>
+          <button type="button" class="tile-btn plus" aria-controls="sp-sante" aria-expanded="false" aria-label="Voir le secteur Santé et Défibrillateurs"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        </div>
       </div>
       <div class="col-6 col-lg-3">
-        <button type="button" class="tile" style="--c: var(--automobile)" aria-controls="sp-automobile" aria-expanded="false">
-          <i class="bi bi-truck tile-icon"></i><span class="num">04</span><h3>Automobile</h3><p>Véhicules, flottes, ateliers.</p><span class="plus"><i class="bi bi-plus-lg"></i></span>
-        </button>
+        <div class="tile" style="--c: var(--informatique)">
+          <img class="tile-img" src="./assets/img/secteurs/informatique.jpg" alt="" width="597" height="800" loading="lazy">
+          <span class="num">04</span><h3>Informatique</h3><p>Équipements informatiques.</p>
+          <button type="button" class="tile-btn plus" aria-controls="sp-informatique" aria-expanded="false" aria-label="Voir le secteur Informatique"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+        </div>
       </div>
     </div>
 
-    <!-- À vérifier : listes d'équipements indicatives, à remplacer par vos contenus réels -->
+    <div class="sector-detail" id="sector-detail">
+    <article class="sector-panel" id="sp-logistique" style="--c: var(--logistique)" hidden>
+      <div class="sp-head"><span class="sp-num">01</span><h3 class="sp-title">Logistique</h3></div>
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="sp-img"><img src="./assets/img/secteurs/logistique.jpg" alt="Chariot élévateur dans un entrepôt" loading="lazy"></div>
+        </div>
+        <div class="col-lg-4">
+          <p class="sp-desc">Des équipements pour accompagner les opérations de manutention et les activités logistiques.</p>
+          <ul class="check-list"><li>Chariots élévateurs</li><li>Manutention et rayonnage</li><li>Convoyeurs</li><li>Équipements d'entrepôt</li></ul>
+        </div>
+        <div class="col-lg-4">
+          <div class="solution">
+            <h4>Notre solution</h4>
+            <ul class="check-list mb-4"><li>Des solutions flexibles et sur mesure</li><li>Une intégration simple et rapide</li><li>Un accompagnement expert</li><li>Un suivi sur le long terme</li></ul>
+            <a href="#contact" class="btn-bp w-100" data-pick-sector="Logistique">Demander une étude <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="sector-panel" id="sp-robotique" style="--c: var(--robotique)" hidden>
+      <div class="sp-head"><span class="sp-num">02</span><h3 class="sp-title">Robotique</h3></div>
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="sp-img"><img src="./assets/img/secteurs/robotique.jpg" alt="Bras robotisé industriel" loading="lazy"></div>
+        </div>
+        <div class="col-lg-4">
+          <p class="sp-desc">Des solutions locatives pour les projets d'équipement robotisé et d'automatisation.</p>
+          <ul class="check-list"><li>Cobots (robots collaboratifs)</li><li>AMR &amp; AIV</li><li>Lignes automatisées</li><li>Systèmes de vision</li></ul>
+        </div>
+        <div class="col-lg-4">
+          <div class="solution">
+            <h4>Notre solution</h4>
+            <ul class="check-list mb-4"><li>Des solutions flexibles et sur mesure</li><li>Une intégration simple et rapide</li><li>Un accompagnement expert</li><li>Un suivi sur le long terme</li></ul>
+            <a href="#contact" class="btn-bp w-100" data-pick-sector="Robotique">Demander une étude <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </article>
+    <article class="sector-panel" id="sp-sante" style="--c: var(--sante)" hidden>
+      <div class="sp-head"><span class="sp-num">03</span><h3 class="sp-title">Santé &amp; Défibrillateurs</h3></div>
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="sp-img"><img src="./assets/img/secteurs/sante-defibrillateurs.jpg" alt="Défibrillateur mural (DAE)" loading="lazy"></div>
+        </div>
+        <div class="col-lg-4">
+          <p class="sp-desc">Des solutions dédiées aux défibrillateurs et aux équipements professionnels associés.</p>
+          <ul class="check-list"><li>Défibrillateurs (DAE)</li><li>Imagerie médicale</li><li>Équipements de diagnostic</li><li>Mobilier médicalisé</li></ul>
+        </div>
+        <div class="col-lg-4">
+          <div class="solution">
+            <h4>Notre solution</h4>
+            <ul class="check-list mb-4"><li>Des solutions flexibles et sur mesure</li><li>Une intégration simple et rapide</li><li>Un accompagnement expert</li><li>Un suivi sur le long terme</li></ul>
+            <a href="#contact" class="btn-bp w-100" data-pick-sector="Santé & Défibrillateurs">Demander une étude <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </article>
     <article class="sector-panel" id="sp-informatique" style="--c: var(--informatique)" hidden>
-      <div class="row g-4 align-items-center">
-        <div class="col-lg-7">
-          <h3 class="sp-title"><span class="sp-num">01</span> Informatique</h3>
-          <p class="text-body-secondary mb-0">Équipez vos équipes et votre infrastructure en lissant l'investissement dans le temps.</p>
-          <ul class="check-list"><li>Postes de travail et portables</li><li>Serveurs et stockage</li><li>Réseau et cybersécurité</li><li>Écrans et périphériques</li></ul>
+      <div class="sp-head"><span class="sp-num">04</span><h3 class="sp-title">Informatique</h3></div>
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <div class="sp-img"><img src="./assets/img/secteurs/informatique.jpg" alt="Ordinateurs portables sur un bureau" loading="lazy"></div>
         </div>
-        <div class="col-lg-5"><div class="solution"><h4>Notre solution</h4><p>Durée et loyers ajustés à votre cycle de renouvellement du parc.</p><a href="#contact" class="btn-bp w-100" data-pick-sector="Informatique">Étudier mon projet <i class="bi bi-arrow-right"></i></a></div></div>
+        <div class="col-lg-4">
+          <p class="sp-desc">Des solutions de location pour les équipements informatiques.</p>
+          <ul class="check-list"><li>Postes de travail &amp; ordinateurs portables</li><li>Mac &amp; Apple Business</li><li>Serveurs &amp; réseaux</li><li>Tablettes &amp; terminaux mobiles</li></ul>
+        </div>
+        <div class="col-lg-4">
+          <div class="solution">
+            <h4>Notre solution</h4>
+            <ul class="check-list mb-4"><li>Des solutions flexibles et sur mesure</li><li>Une intégration simple et rapide</li><li>Un accompagnement expert</li><li>Un suivi sur le long terme</li></ul>
+            <a href="#contact" class="btn-bp w-100" data-pick-sector="Informatique">Demander une étude <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          </div>
+        </div>
       </div>
     </article>
-    <article class="sector-panel" id="sp-medical" style="--c: var(--medical)" hidden>
-      <div class="row g-4 align-items-center">
-        <div class="col-lg-7">
-          <h3 class="sp-title"><span class="sp-num">02</span> Médical</h3>
-          <p class="text-body-secondary mb-0">Financez le matériel de santé sans peser sur la trésorerie de votre structure.</p>
-          <ul class="check-list"><li>Défibrillateurs</li><li>Imagerie et diagnostic</li><li>Équipement de cabinet</li><li>Matériel de soins</li></ul>
-        </div>
-        <div class="col-lg-5"><div class="solution"><h4>Notre solution</h4><p>Un financement adapté à la nature des équipements et à votre activité.</p><a href="#contact" class="btn-bp w-100" data-pick-sector="Santé & Défibrillateurs">Étudier mon projet <i class="bi bi-arrow-right"></i></a></div></div>
-      </div>
-    </article>
-    <article class="sector-panel" id="sp-industrie" style="--c: var(--industrie)" hidden>
-      <div class="row g-4 align-items-center">
-        <div class="col-lg-7">
-          <h3 class="sp-title"><span class="sp-num">03</span> Industrie</h3>
-          <p class="text-body-secondary mb-0">Modernisez vos moyens de production et gardez votre capacité d'investissement.</p>
-          <ul class="check-list"><li>Machines-outils</li><li>Lignes de production</li><li>Robotique et automatisation</li><li>Matériel de manutention</li></ul>
-        </div>
-        <div class="col-lg-5"><div class="solution"><h4>Notre solution</h4><p>Des loyers structurés selon la durée de vie réelle de vos équipements.</p><a href="#contact" class="btn-bp w-100" data-pick-sector="Industrie">Étudier mon projet <i class="bi bi-arrow-right"></i></a></div></div>
-      </div>
-    </article>
-    <article class="sector-panel" id="sp-automobile" style="--c: var(--automobile)" hidden>
-      <div class="row g-4 align-items-center">
-        <div class="col-lg-7">
-          <h3 class="sp-title"><span class="sp-num">04</span> Automobile</h3>
-          <p class="text-body-secondary mb-0">Équipez votre flotte et vos ateliers avec des loyers prévisibles.</p>
-          <ul class="check-list"><li>Véhicules utilitaires</li><li>Flottes professionnelles</li><li>Équipements d'atelier</li><li>Bornes de recharge</li></ul>
-        </div>
-        <div class="col-lg-5"><div class="solution"><h4>Notre solution</h4><p>Un contrat sur-mesure, avec un interlocuteur unique pour tout le parc.</p><a href="#contact" class="btn-bp w-100" data-pick-sector="Autre">Étudier mon projet <i class="bi bi-arrow-right"></i></a></div></div>
-      </div>
-    </article>
+    </div>
 
     <div class="sector-nav">
-      <button type="button" class="round" id="sector-prev" aria-label="Secteur précédent"><i class="bi bi-chevron-left"></i></button>
+      <button type="button" class="nav-txt" id="sector-prev"><i class="bi bi-arrow-left" aria-hidden="true"></i> Précédent</button>
       <div class="dots" id="sector-dots" aria-hidden="true"></div>
-      <button type="button" class="round" id="sector-next" aria-label="Secteur suivant"><i class="bi bi-chevron-right"></i></button>
+      <button type="button" class="nav-txt" id="sector-next">Suivant <i class="bi bi-arrow-right" aria-hidden="true"></i></button>
     </div>
   </div>
 </section>
 
-<!-- ============================ POURQUOI ============================ -->
+<!-- Pourquoi Business Partners -->
 <section id="pourquoi" class="section-pad bg-alt">
   <div class="container">
     <div class="row align-items-center g-5">
@@ -358,16 +371,17 @@
       <div class="col-lg-6 reveal" data-for="client">
         <span class="eyebrow">Pourquoi Business Partners</span>
         <h2 class="section-title">L'expérience au service de <span class="hl">vos équipements.</span></h2>
-        <p class="section-sub">Choisir un financement locatif, c'est aussi choisir un interlocuteur capable de suivre les différentes dimensions de votre dossier. Business Partners coordonne les démarches administratives et contractuelles liées à la mise en location.</p>
+        <p class="section-sub">Choisir un financement locatif, c'est aussi choisir un interlocuteur capable de suivre les différentes dimensions de votre dossier.</p>
+        <p class="section-sub mt-3">Business Partners intervient dans la coordination des démarches administratives et contractuelles liées à la mise en location de vos équipements professionnels.</p>
 
         <div class="d-grid gap-4 mt-4">
           <div class="d-flex gap-3">
-            <div class="icon-box"><i class="bi bi-people"></i></div>
+            <div class="icon-box"><i class="bi bi-people" aria-hidden="true"></i></div>
             <div><h3 class="h5 mb-1">Un interlocuteur pour votre dossier</h3><p class="small text-body-secondary mb-0">Notre équipe assure le suivi des informations et des documents nécessaires au traitement de votre demande.</p></div>
           </div>
           <div class="d-flex gap-3">
-            <div class="icon-box"><i class="bi bi-motherboard"></i></div>
-            <div><h3 class="h5 mb-1">Une approche adaptée au matériel concerné</h3><p class="small text-body-secondary mb-0">Chaque projet est examiné en tenant compte de la nature des équipements et des caractéristiques de l'opération.</p></div>
+            <div class="icon-box"><i class="bi bi-motherboard" aria-hidden="true"></i></div>
+            <div><h3 class="h5 mb-1">Une approche adaptée au matériel concerné</h3><p class="small text-body-secondary mb-0">Chaque projet est examiné en tenant compte de la nature des équipements et des caractéristiques de l'opération envisagée.</p></div>
           </div>
         </div>
       </div>
@@ -394,80 +408,108 @@
   </div>
 </section>
 
-<!-- ============================ FONCTIONNEMENT (étapes selon le profil) ============================ -->
-<section id="fonctionnement" class="section-pad">
-  <div class="container">
-    <div class="reveal">
-      <span class="eyebrow">Le fonctionnement</span>
-      <h2 class="section-title">Comment ça <span class="hl">marche</span> concrètement ?</h2>
-      <p class="section-sub mb-5" data-for="client">En 4 étapes simples, du besoin identifié à l'équipement opérationnel.</p>
-      <p class="section-sub mb-5" data-for="partenaire">En 4 étapes simples, de votre offre commerciale au client équipé.</p>
-    </div>
-
-    <div class="row g-3 row-cols-1 row-cols-md-2 row-cols-xl-4 swipe-m" data-for="client">
-      <div class="col reveal"><div class="step"><div class="step-dot">1</div><h3>Vous identifiez votre besoin</h3><p>Vous choisissez l'équipement et le fournisseur. Vous gardez le libre choix de votre matériel.</p><span class="step-tag">Libre choix du matériel</span></div></div>
-      <div class="col reveal"><div class="step"><div class="step-dot">2</div><h3>Business Partners finance et achète le bien</h3><p>Nous acquérons l'équipement auprès de votre fournisseur. Vous ne déboursez rien. Réponse de financement en moins de 24h.</p><span class="step-tag">Réponse &lt; 24h</span></div></div>
-      <div class="col reveal"><div class="step"><div class="step-dot">3</div><h3>Vous utilisez et payez un loyer mensuel</h3><p>Vous disposez de l'équipement immédiatement. Loyers fixes, prévisibles et déductibles fiscalement. TVA récupérable à chaque échéance.</p><span class="step-tag">Loyers 100% déductibles</span></div></div>
-      <div class="col reveal"><div class="step"><div class="step-dot">4</div><h3>À la fin du contrat, vous décidez</h3><p>Restituer le bien (zéro risque d'obsolescence), renouveler avec des équipements plus récents, ou le racheter à sa valeur résiduelle.</p><span class="step-tag">3 options de fin de contrat</span></div></div>
-    </div>
-
-    <!-- À vérifier : parcours partenaire proposé, à ajuster à votre fonctionnement réel -->
-    <div class="row g-3 row-cols-1 row-cols-md-2 row-cols-xl-4 swipe-m" data-for="partenaire">
-      <div class="col reveal"><div class="step"><div class="step-dot">1</div><h3>Vous proposez le leasing à votre client</h3><p>Dans votre devis, vous présentez la location financière comme alternative à l'achat comptant.</p><span class="step-tag">Offre intégrée</span></div></div>
-      <div class="col reveal"><div class="step"><div class="step-dot">2</div><h3>Nous étudions le dossier</h3><p>Business Partners analyse la demande de votre client et répond en moins de 24h.</p><span class="step-tag">Réponse &lt; 24h</span></div></div>
-      <div class="col reveal"><div class="step"><div class="step-dot">3</div><h3>Nous achetons le matériel auprès de vous</h3><p>Une fois le financement accordé, nous acquérons l'équipement : vous concrétisez la vente.</p><span class="step-tag">Vente financée</span></div></div>
-      <div class="col reveal"><div class="step"><div class="step-dot">4</div><h3>Nous suivons le contrat</h3><p>Nous gérons la relation de location avec votre client. Vous restez concentré sur votre métier.</p><span class="step-tag">Interlocuteur dédié</span></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============================ COMPARATIF (client) ============================ -->
-<section id="comparatif" class="section-pad bg-alt" data-for="client">
+<!-- Comparatif -->
+<section id="comparatif" class="section-pad">
   <div class="container">
     <div class="reveal mb-4">
-      <span class="eyebrow">Pourquoi nous choisir</span>
-      <h2 class="section-title">Leasing Business Partners <span class="hl">vs les autres solutions</span></h2>
+      <span class="eyebrow">Acheter, emprunter ou louer ?</span>
+      <h2 class="section-title">Les différents modes d'acquisition d'actifs <span class="hl">et leurs impacts financiers.</span></h2>
     </div>
     <div class="cmp-wrap table-responsive reveal">
       <table id="cmp">
-        <thead><tr><th></th><th>Achat</th><th>Leasing bancaire</th><th class="col-bp">Business Partners</th></tr></thead>
+        <caption class="visually-hidden">Comparaison des fonds propres, du crédit bancaire et de la location évolutive</caption>
+        <thead><tr><th scope="col"><span class="visually-hidden">Critère</span></th><th scope="col">Fonds propres</th><th scope="col">Crédit bancaire</th><th scope="col" class="col-bp">Location évolutive</th></tr></thead>
         <tbody>
-          <tr><td class="lbl">Transparence contractuelle</td><td class="ic-no">✕</td><td class="ic-ok">✓</td><td class="col-bp ic-star">✓✓</td></tr>
-          <tr><td class="lbl">Gestion de parc simplifiée</td><td class="ic-no">✕</td><td class="ic-no">✕</td><td class="col-bp ic-star">✓✓</td></tr>
-          <tr><td class="lbl">Audit &amp; conseil dédié</td><td class="ic-no">✕</td><td class="ic-no">✕</td><td class="col-bp ic-star">✓✓</td></tr>
-          <tr><td class="lbl">Structuration sur-mesure</td><td class="ic-no">✕</td><td class="ic-no">✕</td><td class="col-bp ic-star">✓✓</td></tr>
-          <tr><td class="lbl">Expertise France + UE + UK</td><td class="ic-no">✕</td><td class="ic-no">✕</td><td class="col-bp ic-star">✓✓</td></tr>
+          <tr><th scope="row" class="lbl">Impact trésorerie</th><td>100 % du montant investi<br>Avance totale de TVA</td><td>Charge sur la durée du crédit</td><td class="col-bp">Charge sur la durée d'utilisation<br>TVA lissée</td></tr>
+          <tr><th scope="row" class="lbl">Impact bilan</th><td>Actifs immobilisés alourdis</td><td>Capacité d'endettement réduite</td><td class="col-bp">Hors bilan</td></tr>
+          <tr><th scope="row" class="lbl">Coût</th><td>Capital investi<br>Coût d'opportunité</td><td>Taux de financement</td><td class="col-bp">Taux de financement en utilisation réelle</td></tr>
+          <tr><th scope="row" class="lbl">Flexibilité</th><td>Faible</td><td>Limitée aux ajouts</td><td class="col-bp">Totale</td></tr>
         </tbody>
       </table>
     </div>
   </div>
 </section>
 
-<!-- ============================ CONTACT ============================ -->
+<!-- Avantages financiers et opérationnels (partenaire) -->
+<section id="avantages" class="section-pad bg-alt" data-for="partenaire">
+  <div class="container">
+    <div class="reveal">
+      <span class="eyebrow">Pour vos clients</span>
+      <h2 class="section-title">Les avantages <span class="hl">de la location évolutive.</span></h2>
+    </div>
+    <div class="row g-5 mt-0">
+      <div class="col-lg-6">
+        <h3 class="adv-title reveal"><i class="bi bi-graph-up-arrow" aria-hidden="true"></i> Les avantages financiers</h3>
+        <div class="d-grid gap-3">
+          <div class="card-bp interest reveal"><span class="n">1</span><p>Lisser l'investissement sur des durées correspondant à l'exploitation des matériels</p></div>
+          <div class="card-bp interest reveal"><span class="n">2</span><p>Préserver la trésorerie : les fonds propres restent disponibles</p></div>
+          <div class="card-bp interest reveal"><span class="n">3</span><p>Comptabiliser les loyers en charges d'exploitation : votre capacité d'endettement reste intacte (engagement hors bilan)</p></div>
+          <div class="card-bp interest reveal"><span class="n">4</span><p>Faire correspondre les coûts à des durées d'utilisation et non à des durées de financement</p></div>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <h3 class="adv-title reveal"><i class="bi bi-gear-wide-connected" aria-hidden="true"></i> Les avantages opérationnels</h3>
+        <div class="d-grid gap-3">
+          <div class="card-bp interest reveal"><span class="n">1</span><p>Accroître la productivité de l'entreprise en gérant les évolutions dans un budget maîtrisé</p></div>
+          <div class="card-bp interest reveal"><span class="n">2</span><p>Réduire les coûts de gestion administrative grâce à l'externalisation de la gestion et du suivi des actifs</p></div>
+          <div class="card-bp interest reveal"><span class="n">3</span><p>Garantir le recyclage des matériels sortant des contrats de location</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Parcours / fonctionnement -->
+<section id="fonctionnement" class="section-pad">
+  <div class="container">
+    <div class="reveal" data-for="client">
+      <span class="eyebrow">Votre parcours</span>
+      <h2 class="section-title mb-5">Votre projet, <span class="hl">étape par étape.</span></h2>
+    </div>
+    <div class="reveal" data-for="partenaire">
+      <span class="eyebrow">Le fonctionnement</span>
+      <h2 class="section-title mb-5">Comment ça <span class="hl">marche</span> concrètement ?</h2>
+    </div>
+
+    <div class="row g-3 row-cols-1 row-cols-md-3 swipe-m" data-for="client">
+      <div class="col reveal"><div class="step"><div class="step-dot">01</div><h3>Présentez votre besoin</h3><p>Indiquez l'équipement souhaité, votre entreprise et les éléments disponibles sur le projet.</p></div></div>
+      <div class="col reveal"><div class="step"><div class="step-dot">02</div><h3>Validation et signature</h3><p>Après accord sur les conditions proposées, les documents contractuels sont transmis pour signature.</p></div></div>
+      <div class="col reveal"><div class="step"><div class="step-dot">03</div><h3>Mise en location</h3><p>Le dossier est finalisé selon les conditions prévues au contrat et après réception des justificatifs nécessaires.</p></div></div>
+    </div>
+
+    <div class="row g-3 row-cols-1 row-cols-md-3 swipe-m" data-for="partenaire">
+      <div class="col reveal"><div class="step"><div class="step-dot">01</div><h3>Vous identifiez votre besoin</h3><p>Vous choisissez l'équipement et le fournisseur. Informatique, médical, industriel, automobile : tout actif professionnel est éligible. Vous gardez le libre choix de votre matériel.</p><span class="step-tag">Libre choix du matériel</span></div></div>
+      <div class="col reveal"><div class="step"><div class="step-dot">02</div><h3>Vous utilisez et payez un loyer mensuel</h3><p>Vous disposez de l'équipement immédiatement. Les loyers sont fixes, prévisibles et entièrement déductibles fiscalement. La TVA est récupérable à chaque échéance.</p><span class="step-tag">Loyers 100 % déductibles</span></div></div>
+      <div class="col reveal"><div class="step"><div class="step-dot">03</div><h3>À la fin du contrat, vous décidez</h3><p>Trois options s'offrent à vous : restituer le bien (zéro risque d'obsolescence), renouveler le contrat avec des équipements plus récents, ou racheter le bien à sa valeur résiduelle.</p><span class="step-tag">3 options de fin de contrat</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
 <section id="contact" class="section-pad band on-navy">
   <div class="container">
     <div class="row g-5">
       <div class="col-lg-5 reveal">
         <span class="eyebrow">Contact</span>
-        <h2 class="section-title" data-for="client">Un besoin d'équipement ?</h2>
-        <h2 class="section-title" data-for="partenaire">Devenez partenaire.</h2>
-        <p class="section-sub" data-for="client">Présentez-nous votre projet en quelques informations. Notre équipe prendra connaissance de votre demande et reviendra vers vous pour en préciser les modalités.</p>
+        <h2 class="section-title" data-for="client">Un besoin d'équipement ? <span class="hl">Échangeons.</span></h2>
+        <h2 class="section-title" data-for="partenaire">Devenez <span class="hl">partenaire.</span></h2>
+        <p class="section-sub" data-for="client">Présentez-nous votre projet en quelques informations. Notre équipe pourra prendre connaissance de votre demande et revenir vers vous pour en préciser les modalités.</p>
         <p class="section-sub" data-for="partenaire">Parlez-nous de votre activité et des équipements que vous commercialisez. Notre équipe reviendra vers vous pour construire votre offre de financement.</p>
         <div class="recap mt-4">
-          <strong class="font-display"><i class="bi bi-info-circle me-2"></i>Votre demande en bref</strong>
+          <strong class="font-display"><i class="bi bi-info-circle me-2" aria-hidden="true"></i>Votre demande en bref</strong>
           <ul data-for="client"><li>Étude personnalisée selon vos équipements</li><li>Accompagnement administratif et contractuel</li><li>Un interlocuteur dédié à votre dossier</li></ul>
-          <ul data-for="partenaire"><li>Offre de financement adaptée à votre catalogue</li><li>Réponse aux dossiers de vos clients en moins de 24h</li><li>Un interlocuteur dédié à votre activité</li></ul>
+          <ul data-for="partenaire"><li>Offre de financement adaptée à votre catalogue</li><li>Étude des dossiers de vos clients</li><li>Un interlocuteur dédié à votre activité</li></ul>
         </div>
       </div>
 
       <div class="col-lg-7 reveal">
         <div class="form-card">
           <h2 class="h3 mb-1">Parlons de <span class="hl">votre projet</span></h2>
-          <p class="text-body-secondary mb-3">Réponse sous 24h, sans engagement.</p>
+          <p class="text-body-secondary mb-3">Sans engagement.</p>
 
           <div id="profil-tabs" class="aud-switch mb-4" role="group" aria-label="Vous êtes">
-            <button type="button" data-aud-set="client" aria-pressed="true"><i class="bi bi-buildings me-1"></i> Client</button>
-            <button type="button" data-aud-set="partenaire" aria-pressed="false"><i class="bi bi-people-fill me-1"></i> Partenaire</button>
+            <button type="button" data-aud-set="client" aria-pressed="true"><i class="bi bi-buildings me-1" aria-hidden="true"></i> Client</button>
+            <button type="button" data-aud-set="partenaire" aria-pressed="false"><i class="bi bi-people-fill me-1" aria-hidden="true"></i> Partenaire</button>
           </div>
 
           <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
@@ -485,19 +527,18 @@
                 <label for="secteur">Secteur d'activité</label>
                 <select class="bp-field" id="secteur" name="secteur">
                   <option value="" selected>Sélectionnez un secteur</option>
-                  <option value="Informatique">Informatique</option>
-                  <option value="Santé & Défibrillateurs">Médical, santé &amp; défibrillateurs</option>
-                  <option value="Industrie">Industrie</option>
                   <option value="Logistique">Logistique</option>
                   <option value="Robotique">Robotique</option>
-                  <option value="Autre">Automobile et autres</option>
+                  <option value="Santé & Défibrillateurs">Santé &amp; Défibrillateurs</option>
+                  <option value="Informatique">Informatique</option>
+                  <option value="Autre">Autre</option>
                 </select>
               </div>
               <div class="col-sm-6">
                 <label for="equipement"><span data-for="client">Équipement recherché</span><span data-for="partenaire">Équipements que vous proposez</span> <span class="req">*</span></label>
                 <input class="bp-field" type="text" id="equipement" name="equipement" required
-                  placeholder="Ex : postes informatiques, robots, matériel médical…"
-                  data-ph-client="Ex : postes informatiques, robots, matériel médical…"
+                  placeholder="Ex : chariot élévateur, robot, défibrillateur…"
+                  data-ph-client="Ex : chariot élévateur, robot, défibrillateur…"
                   data-ph-partenaire="Ex : gamme de matériel, marques, prix moyen…">
               </div>
               <div class="col-12">
@@ -508,14 +549,15 @@
                   data-ph-partenaire="Présentez votre activité, le profil de vos clients et le volume de ventes à financer…"></textarea>
               </div>
               <div class="col-12"><div id="form-error" class="form-msg err" role="alert"></div></div>
-              <div class="col-12"><button class="btn-bp w-100" type="submit"><span data-for="client">Envoyer ma demande</span><span data-for="partenaire">Envoyer ma candidature</span> <i class="bi bi-send"></i></button></div>
+              <div class="col-12"><button class="btn-bp w-100" type="submit"><span data-for="client">Envoyer ma demande</span><span data-for="partenaire">Envoyer ma candidature</span> <i class="bi bi-send" aria-hidden="true"></i></button></div>
+              <div class="col-12"><p class="small text-body-secondary mb-0">Vos informations servent uniquement à traiter votre demande. Voir notre <a href="./confidentialite.html">politique de confidentialité</a>.</p></div>
             </div>
           </form>
 
           <div id="form-success" class="success" hidden role="status">
-            <div class="ok"><i class="bi bi-check-lg"></i></div>
+            <div class="ok"><i class="bi bi-check-lg" aria-hidden="true"></i></div>
             <h3 class="h4">Demande transmise</h3>
-            <p class="text-body-secondary mx-auto" style="max-width:40ch">Merci. Notre équipe a bien pris connaissance de votre demande et vous recontacte sous 24h.</p>
+            <p class="text-body-secondary mx-auto" style="max-width:40ch">Merci. Notre équipe a bien reçu votre demande et reviendra vers vous pour en préciser les modalités.</p>
             <button type="button" id="reset-form-btn" class="btn-ghost">Envoyer une autre demande</button>
           </div>
         </div>
@@ -527,18 +569,19 @@
 </main>
 
 <footer class="site-footer">
-  <div class="container">© <span id="year"></span> Business Partners · Siège à Nanterre · France · UE · Royaume-Uni</div>
+  <div class="container">© <span id="year"></span> Business Partners · Siège à Nanterre · France · UE · Royaume-Uni · <a href="./mentions-legales.html">Mentions légales</a> · <a href="./confidentialite.html">Confidentialité</a></div>
 </footer>
 
-<!-- Barre d'onglets façon application (mobile / tablette) -->
+<!-- Navigation mobile -->
 <nav class="tabbar d-lg-none" aria-label="Navigation rapide">
-  <a href="#top" data-spy="hero profil"><i class="bi bi-house"></i><span>Accueil</span></a>
-  <a href="#location" data-spy="location pourquoi-leasing pour-qui interets"><i class="bi bi-stars"></i><span>Solution</span></a>
-  <a href="#secteurs" data-spy="secteurs pourquoi"><i class="bi bi-grid"></i><span>Secteurs</span></a>
-  <a href="#fonctionnement" data-spy="fonctionnement comparatif"><i class="bi bi-list-ol"></i><span>Étapes</span></a>
-  <a href="#contact" data-spy="contact"><i class="bi bi-chat-dots"></i><span>Contact</span></a>
+  <a href="#top" data-spy="hero profil"><i class="bi bi-house" aria-hidden="true"></i><span>Accueil</span></a>
+  <a href="#location" data-spy="location actifs"><i class="bi bi-stars" aria-hidden="true"></i><span>Solution</span></a>
+  <a href="#secteurs" data-spy="secteurs pourquoi"><i class="bi bi-grid" aria-hidden="true"></i><span>Secteurs</span></a>
+  <a href="#fonctionnement" data-spy="comparatif avantages fonctionnement"><i class="bi bi-list-ol" aria-hidden="true"></i><span>Étapes</span></a>
+  <a href="#contact" data-spy="contact"><i class="bi bi-chat-dots" aria-hidden="true"></i><span>Contact</span></a>
 </nav>
 
+<script src="./assets/js/header.js"></script>
 <script src="./assets/js/site.js"></script>
 </body>
 </html>
