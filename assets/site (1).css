@@ -388,7 +388,7 @@ html.drawer-open .bp-drawer { transform: none; visibility: visible; }
     linear-gradient(150deg, var(--band-a), var(--band-b));
 }
 .location-lead {
-  font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.5; font-weight: 500; color: #fff;
+  font-size: clamp(1.25rem, 2vw, 1.6rem); line-height: 1.5; font-weight: 100; color: #fff;
   padding-left: 1.4rem; border-left: 4px solid var(--hero-accent); margin: 1.5rem 0 1.25rem;
 }
 .location-lead em { font-style: normal; color: var(--hero-accent); }
@@ -606,4 +606,59 @@ select.bp-field option { background: var(--surface); color: var(--ink); }
   .swipe-dots { display: flex; justify-content: center; gap: 7px; margin-top: .25rem; }
   .swipe-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--line); transition: width .25s, background-color .25s; }
   .swipe-dots i.on { width: 20px; border-radius: 99px; background: var(--cta); }
+}
+
+/* ---------- 18. PAGES ENTREPRISES / PARTENAIRES ---------- */
+/* Sélecteur Client | Partenaire en liens */
+.aud-switch a { color: var(--ink-muted); padding: .4rem .95rem; border-radius: 999px; font-weight: 600; font-size: .85rem; transition: background-color .2s, color .2s; }
+.aud-switch a[aria-current="page"] { background: var(--aud, var(--blue)); color: #fff; }
+html[data-audience="partenaire"] .aud-switch a[aria-current="page"],
+[data-bs-theme="dark"] .aud-switch a[aria-current="page"] { color: #0B1A40; }
+.bp-subbar .aud-switch a { flex: 1; text-align: center; padding: .4rem .5rem; font-size: .9rem; }
+
+.hero .lead-text strong { color: #fff; font-weight: 600; }
+
+/* Hero entreprises : photo en fond */
+.hero--photo { padding: clamp(4.5rem, 9vw, 7.5rem) 0; }
+.hero-bg { position: absolute; top: 0; right: 0; bottom: 0; width: 58%; z-index: 0; }
+.hero-bg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity 1.6s ease; }
+.hero-bg img.on { opacity: 1; }
+.hero-bg::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(90deg, var(--hero-a) 0%, color-mix(in srgb, var(--hero-a) 55%, transparent) 35%, color-mix(in srgb, var(--hero-b) 15%, transparent) 100%),
+    linear-gradient(0deg, color-mix(in srgb, var(--hero-b) 75%, transparent) 0%, transparent 45%);
+}
+[data-bs-theme="dark"] .hero-bg img { filter: brightness(.55) saturate(.8); }
+.hero--photo + .band { border-top: 1px solid rgba(255, 255, 255, .08); }
+
+/* Hero partenaires : mosaïque de photos */
+.mosaic { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 360px; margin-left: auto; padding-bottom: 42px; }
+.mosaic img {
+  width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, .18); box-shadow: 0 24px 40px -22px rgba(0, 0, 0, .7);
+  animation: bob 7s ease-in-out infinite;
+}
+.mosaic img:nth-child(even) { animation-name: bobLow; animation-delay: -3s; }
+.mosaic img:nth-child(3) { animation-delay: -1.5s; }
+@keyframes bobLow { 0%, 100% { transform: translateY(42px); } 50% { transform: translateY(32px); } }
+[data-bs-theme="dark"] .mosaic img { filter: brightness(.7) saturate(.85); }
+
+/* Photo encadrée (Pourquoi / Relation) */
+.photo-frame { position: relative; margin: 0 14px 14px 0; }
+.photo-frame::before { content: ""; position: absolute; inset: 18px -14px -14px 18px; border: 1px solid color-mix(in srgb, var(--cta) 60%, transparent); border-radius: 24px; }
+.photo-frame img { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; max-height: 520px; object-fit: cover; border-radius: 22px; box-shadow: var(--shadow); }
+
+/* Secteurs : textes des pages dédiées */
+.tile p.tile-txt-long { max-width: none; font-size: .85rem; }
+.sp-sub { font-family: var(--font-display); font-size: 1.1rem; font-weight: 600; margin-bottom: .6rem; }
+
+/* Mode sombre : les photos s'assombrissent avec le fond */
+[data-bs-theme="dark"] .tile-img,
+[data-bs-theme="dark"] .sp-img img,
+[data-bs-theme="dark"] .photo-frame img { filter: brightness(.8) saturate(.9); }
+
+@media (max-width: 991.98px) {
+  .hero-bg { width: 100%; }
+  .hero-bg::after { background: linear-gradient(180deg, color-mix(in srgb, var(--hero-a) 82%, transparent), color-mix(in srgb, var(--hero-b) 94%, transparent)); }
 }

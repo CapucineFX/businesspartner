@@ -1,0 +1,918 @@
+<!DOCTYPE html>
+<html lang="fr" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- SEO -->
+  <title>Financement locatif pour fournisseurs | Business Partners</title>
+  <meta name="description" content="Fournisseurs et distributeurs : développez vos ventes grâce au financement locatif. Découvrez les solutions et l’accompagnement de Business Partners.">
+  <link rel="canonical" href="https://www.votre-domaine.fr/partenaires/">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Business Partners">
+  <meta property="og:title" content="Financement locatif pour fournisseurs | Business Partners">
+  <meta property="og:description" content="Fournisseurs et distributeurs : développez vos ventes grâce au financement locatif.">
+  <meta property="og:url" content="https://www.votre-domaine.fr/partenaires/">
+  <meta property="og:image" content="https://www.votre-domaine.fr/img/og-partenaires.jpg">
+
+  <!-- Données structurées -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "@id": "https://www.votre-domaine.fr/partenaires/#webpage",
+        "url": "https://www.votre-domaine.fr/partenaires/",
+        "name": "Financement locatif pour fournisseurs | Business Partners",
+        "description": "Fournisseurs et distributeurs : développez vos ventes grâce au financement locatif. Découvrez les solutions et l’accompagnement de Business Partners.",
+        "inLanguage": "fr-FR",
+        "isPartOf": { "@type": "WebSite", "name": "Business Partners", "url": "https://www.votre-domaine.fr/" },
+        "breadcrumb": { "@id": "https://www.votre-domaine.fr/partenaires/#breadcrumb" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://www.votre-domaine.fr/partenaires/#breadcrumb",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Accueil", "item": "https://www.votre-domaine.fr/" },
+          { "@type": "ListItem", "position": 2, "name": "Partenaires", "item": "https://www.votre-domaine.fr/partenaires/" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- Thème -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('bp-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-bs-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="icon" href="./assets/img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/css/fonts.css">
+  <link rel="stylesheet" href="./assets/vendor/bootstrap/bootstrap.min.css">
+  <link rel="stylesheet" href="./assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+
+  <style>
+    /* PALETTE */
+    :root {
+      --bp-navy: #002060;
+      --bp-navy-md: #003087;
+      --bp-blue: #1A56C4;
+      --bp-gold: #F0A500;
+      --bp-orange: #f39641;
+      --bp-orange-hover: #f7ad6a;
+      --bp-off: #F7F8FC;
+      --bp-grey: #6B7280;
+      --bp-dark: #0D1B3E;
+      --bp-text: #1C2A4A;
+
+      --sec-logistique: #b8651a;
+      --sec-robotique: #d6293c;
+      --sec-sante: #0E9C8C;
+      --sec-info: #2c4cf0;
+
+      --bp-bg: #ffffff;
+      --bp-surface: var(--bp-off);
+      --bp-card: #ffffff;
+      --bp-border: rgba(0, 32, 96, .09);
+      --bp-heading: var(--bp-navy);
+      --bp-body: var(--bp-text);
+      --bp-muted: var(--bp-grey);
+      --bp-shadow: 0 10px 30px -12px rgba(0, 32, 96, .18);
+      --bp-header-h: 76px;
+      --bp-radius: 18px;
+    }
+    [data-bs-theme="dark"] {
+      --bp-orange: #ff9f45;
+      --bp-orange-hover: #ffb873;
+      --bp-bg: #132e66;
+      --bp-surface: #0f2758;
+      --bp-card: #1b3a78;
+      --bp-border: rgba(255, 255, 255, .12);
+      --bp-heading: #ffffff;
+      --bp-body: #dfe5f2;
+      --bp-muted: #a3aec6;
+      --bp-shadow: 0 10px 30px -12px rgba(0, 0, 0, .4);
+    }
+
+    /* BASE */
+    html { scroll-behavior: auto; }
+    html, body { overflow-x: clip; }
+    body {
+      font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bp-bg);
+      color: var(--bp-body);
+      padding-top: var(--bp-header-h);
+    }
+    section[id] { scroll-margin-top: calc(var(--bp-header-h) + 12px); }
+    h1, h2, h3 { font-family: "Space Grotesk", "Inter", sans-serif; color: var(--bp-heading); font-weight: 700; letter-spacing: -.015em; }
+    h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); }
+    h3 { font-size: 1.15rem; font-weight: 700; }
+    strong { color: var(--bp-heading); font-weight: 700; }
+    .text-muted-bp { color: var(--bp-muted); }
+    .section { padding: 96px 0; }
+    .section-alt { background: var(--bp-surface); }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: .5rem;
+      font-size: .78rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase;
+      color: var(--bp-orange); margin-bottom: 1rem;
+    }
+    .eyebrow::before { content: ""; width: 28px; height: 2px; background: currentColor; border-radius: 2px; }
+    .section-intro { max-width: 720px; font-size: 1.08rem; }
+
+    /* BOUTONS */
+    .btn-bp {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: var(--bp-orange); color: #0B1A40; border: 0;
+      font-weight: 600; font-size: .92rem; padding: .62rem 1.25rem; border-radius: 10px;
+      box-shadow: 0 6px 18px -10px rgba(243, 150, 65, .8);
+      transition: background-color .2s;
+    }
+    .btn-bp:hover, .btn-bp:focus-visible { background: var(--bp-orange-hover); color: #0B1A40; }
+    .btn-ghost {
+      display: inline-flex; align-items: center; gap: .5rem;
+      border: 1px solid rgba(255,255,255,.45); color: #fff; font-weight: 500; font-size: .92rem;
+      padding: .62rem 1.2rem; border-radius: 10px; background: transparent;
+    }
+    .btn-ghost:hover { background: rgba(255,255,255,.1); color: #fff; border-color: #fff; }
+    :focus-visible { outline: 3px solid var(--bp-orange); outline-offset: 3px; }
+
+    /* HEADER */
+    .bp-header {
+      position: fixed; inset: 0 0 auto 0; height: var(--bp-header-h); z-index: 1030;
+      background: rgba(0, 32, 96, .96); backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+    .bp-header .container { height: 100%; display: flex; align-items: center; gap: 1.5rem; }
+    .bp-logo img { height: 42px; width: auto; }
+    .bp-nav { display: flex; gap: .25rem; margin-left: auto; }
+    .bp-nav a {
+      color: rgba(255,255,255,.78); text-decoration: none; font-weight: 600; font-size: .93rem;
+      padding: .5rem .85rem; border-radius: 999px; position: relative; white-space: nowrap;
+    }
+    @media (max-width: 1199.98px) { .bp-nav a { padding: .5rem .55rem; font-size: .86rem; } }
+    .bp-nav a:hover { color: #fff; }
+    .bp-nav a.active { color: #fff; background: rgba(255,255,255,.1); }
+    .bp-nav a.active::after {
+      content: ""; position: absolute; left: 50%; bottom: 2px; width: 16px; height: 3px;
+      transform: translateX(-50%); background: var(--bp-orange); border-radius: 3px;
+    }
+    .bp-switch {
+      display: flex; background: rgba(255,255,255,.08); border-radius: 999px; padding: 4px;
+    }
+    .bp-switch a {
+      color: rgba(255,255,255,.75); font-size: .82rem; font-weight: 700; text-decoration: none;
+      padding: .4rem .9rem; border-radius: 999px; white-space: nowrap;
+    }
+    .bp-switch a[aria-current="page"] { background: var(--bp-orange); color: #0B1A40; }
+    .icon-btn {
+      width: 42px; height: 42px; border-radius: 50%; border: 0; display: grid; place-items: center;
+      background: rgba(255,255,255,.1); color: #fff; font-size: 1.1rem;
+    }
+    .icon-btn:hover { background: rgba(255,255,255,.18); }
+    .offcanvas.bp-menu { background: var(--bp-navy); color: #fff; visibility: visible; transition: transform .3s ease; }
+    .menu-fond { position: fixed; inset: 0; z-index: 1044; background: rgba(0,0,0,.5); opacity: 0; visibility: hidden; transition: opacity .25s, visibility .25s; }
+    html.menu-ouvert { overflow: hidden; }
+    html.menu-ouvert .menu-fond { opacity: 1; visibility: visible; }
+    .bp-menu .nav-link { color: rgba(255,255,255,.85); font-weight: 600; padding: .85rem 0; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .bp-menu .nav-link.active { color: var(--bp-orange); }
+
+    /* HERO */
+    .hero {
+      position: relative; overflow: hidden; color: #fff;
+      background: radial-gradient(1200px 600px at 85% -10%, #1A56C4 0%, transparent 60%),
+                  linear-gradient(160deg, #002060 0%, #003087 55%, #0D1B3E 100%);
+      padding: 88px 0 110px;
+    }
+    .hero h1 { color: #fff; font-size: clamp(2.1rem, 4.6vw, 3.6rem); line-height: 1.08; }
+    .hero h1 .accent { color: var(--bp-orange); }
+    .hero .lead { color: rgba(255,255,255,.85); font-size: 1.15rem; max-width: 600px; }
+    .hero p:not(.lead):not(.eyebrow) { color: rgba(255,255,255,.72); max-width: 600px; }
+    .hero strong { color: #fff; }
+    .hero .eyebrow strong { color: var(--bp-orange); font-weight: 700; }
+    .hero .breadcrumb { --bs-breadcrumb-divider-color: rgba(255,255,255,.4); font-size: .85rem; }
+    .hero .breadcrumb a { color: rgba(255,255,255,.65); text-decoration: none; }
+    .hero .breadcrumb .active { color: rgba(255,255,255,.9); }
+    .blob { position: absolute; border-radius: 50%; filter: blur(60px); opacity: .45; pointer-events: none; }
+    .blob-1 { width: 380px; height: 380px; background: var(--bp-orange); right: -120px; bottom: -160px; animation: float 14s ease-in-out infinite; }
+    .blob-2 { width: 300px; height: 300px; background: var(--bp-blue); left: -100px; top: 30%; animation: float 18s ease-in-out infinite reverse; }
+    @keyframes float { 50% { transform: translate(40px, -30px) scale(1.08); } }
+    .hero-grid {
+      position: absolute; inset: 0; pointer-events: none; opacity: .12;
+      background-image: linear-gradient(rgba(255,255,255,.4) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,.4) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse at 70% 40%, #000 0%, transparent 70%);
+    }
+    .hero-photos { position: relative; height: 470px; }
+    .hp-main {
+      position: absolute; top: 0; right: 0; width: 72%; height: 100%; margin: 0;
+      border-radius: 20px; overflow: hidden; background: var(--bp-dark);
+      box-shadow: 0 30px 60px -30px rgba(0,0,0,.7);
+    }
+    .hp-main img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      opacity: 0; transform: scale(1.08); transition: opacity 1.4s ease, transform 7s ease-out;
+    }
+    .hp-main img.is-on { opacity: 1; transform: scale(1); }
+    .hp-main::after {
+      content: ""; position: absolute; inset: 0; pointer-events: none;
+      background: linear-gradient(180deg, rgba(0,32,96,0) 45%, rgba(0,32,96,.55) 75%, rgba(0,32,96,.95) 100%);
+    }
+    .hp-frame {
+      position: absolute; top: 22px; right: -18px; width: 72%; height: 100%;
+      border: 1px solid rgba(243,150,65,.55); border-radius: 22px;
+    }
+    .hp-caption {
+      position: absolute; left: 1.4rem; right: 1.4rem; bottom: 1.3rem; z-index: 1;
+      display: flex; align-items: center; justify-content: space-between; color: #fff;
+    }
+    .hp-caption small { display: block; font-size: .7rem; letter-spacing: .14em; text-transform: uppercase; color: var(--bp-orange); }
+    .hp-caption strong { font-family: "Space Grotesk", sans-serif; font-size: 1.15rem; font-weight: 600; color: #fff; }
+    .hp-dots { display: flex; gap: 6px; }
+    .hp-dots i { width: 6px; height: 6px; border-radius: 6px; background: rgba(255,255,255,.4); transition: width .4s, background-color .4s; }
+    .hp-dots i.on { width: 22px; background: var(--bp-orange); }
+    .hp-small {
+      position: absolute; left: 0; bottom: 40px; width: 38%; aspect-ratio: 1; margin: 0;
+      border-radius: 16px; overflow: hidden; border: 6px solid #00266e;
+      box-shadow: 0 24px 40px -20px rgba(0,0,0,.7);
+    }
+    .hp-small img { width: 100%; height: 100%; object-fit: cover; transition: opacity .8s ease; }
+    .hp-note {
+      position: absolute; left: 4%; top: 46px; max-width: 220px; padding: .9rem 1.1rem;
+      border-radius: 14px; font-size: .85rem; line-height: 1.45; color: rgba(255,255,255,.88);
+      background: rgba(7,15,38,.55); border: 1px solid rgba(255,255,255,.14); backdrop-filter: blur(10px);
+    }
+    .hp-note strong { display: block; color: #fff; font-weight: 600; margin-bottom: 2px; }
+    .hero-wave { position: absolute; bottom: -1px; left: 0; width: 100%; height: 60px; color: var(--bp-bg); }
+
+    /* CARTES */
+    .bp-card {
+      background: var(--bp-card); border: 1px solid var(--bp-border); border-radius: var(--bp-radius);
+      padding: 1.8rem; height: 100%; box-shadow: var(--bp-shadow);
+      transition: transform .25s, border-color .25s;
+    }
+    .bp-card:hover { transform: translateY(-4px); border-color: rgba(243,150,65,.45); }
+    .bp-icon {
+      width: 54px; height: 54px; border-radius: 15px; display: grid; place-items: center;
+      font-size: 1.45rem; color: #fff; margin-bottom: 1.2rem;
+      background: linear-gradient(135deg, var(--bp-navy-md), var(--bp-blue));
+    }
+    .bp-icon.orange { background: linear-gradient(135deg, var(--bp-orange), var(--bp-gold)); }
+    .bp-card p { color: var(--bp-muted); margin: 0; }
+    .highlight-panel {
+      border-left: 4px solid var(--bp-orange); padding: 1.2rem 1.4rem; border-radius: 0 14px 14px 0;
+      background: var(--bp-card); box-shadow: var(--bp-shadow);
+    }
+
+    /* SECTEURS (cartes expansibles) */
+    .sectors { display: flex; gap: 14px; height: 460px; }
+    .sector {
+      --c: var(--bp-blue);
+      position: relative; flex: 1; min-width: 0; border-radius: 22px; overflow: hidden; color: #fff;
+      background: var(--bp-navy);
+      transition: flex .55s cubic-bezier(.2,.8,.2,1);
+    }
+    .sector-img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      filter: saturate(.85); transition: transform .8s ease; z-index: 0;
+    }
+    .sector-toggle, .sector-body, .sector::after { z-index: 2; }
+    .sector:hover .sector-img { transform: scale(1.04); }
+    .sector::before {
+      content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+      background: linear-gradient(180deg, rgba(0,32,96,.15) 0%, rgba(0,32,96,.35) 40%, rgba(0,32,96,.88) 78%, #002060 100%);
+    }
+    .sector::after {
+      content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--c);
+    }
+    .sector.is-open { flex: 2.6; }
+    .sector-toggle {
+      position: absolute; inset: 0; width: 100%; border: 0; background: transparent; color: inherit;
+      text-align: left; padding: 1.5rem; display: flex; flex-direction: column; justify-content: flex-end; cursor: pointer;
+    }
+    .sector-toggle:focus-visible { outline-offset: -6px; }
+    .sector-badge {
+      width: 50px; height: 50px; border-radius: 14px; display: grid; place-items: center; font-size: 1.4rem;
+      background: var(--c); margin-bottom: auto; box-shadow: 0 8px 20px -6px rgba(0,0,0,.4);
+    }
+    .sector h3 { color: #fff; font-size: 1.3rem; margin: 0; position: relative; }
+    .sector-body {
+      position: relative; padding: 0 1.5rem 1.5rem; max-width: 460px;
+      opacity: 0; visibility: hidden; transform: translateY(12px);
+      transition: opacity .35s .15s, transform .35s .15s, visibility 0s .5s;
+    }
+    .sector.is-open .sector-body { opacity: 1; visibility: visible; transform: none; transition-delay: .2s, .2s, 0s; }
+    .sector.is-open .sector-toggle { position: relative; inset: auto; height: auto; flex: 1; padding-bottom: .8rem; }
+    .sector.is-open { display: flex; flex-direction: column; }
+    .sector-body p { color: rgba(255,255,255,.85); margin-bottom: 1rem; }
+    .sector-link { color: #fff; font-weight: 700; text-decoration: none; display: inline-flex; gap: .4rem; align-items: center; border-bottom: 2px solid var(--c); padding-bottom: 2px; }
+    .sector-link:hover { color: var(--bp-orange-hover); }
+    .sector-plus { position: absolute; top: 1.5rem; right: 1.5rem; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; background: rgba(255,255,255,.15); transition: transform .3s; }
+    .sector.is-open .sector-plus { transform: rotate(45deg); }
+
+    /* ÉTAPES */
+    .mode-card { position: relative; padding-top: 2.4rem; }
+    .mode-num {
+      position: absolute; top: -18px; left: 1.8rem; width: 44px; height: 44px; border-radius: 12px;
+      display: grid; place-items: center; font-weight: 800; color: #fff; background: var(--bp-orange);
+      box-shadow: 0 8px 20px -6px rgba(243,150,65,.7);
+    }
+    .mode-flow { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.2rem; }
+    .mode-flow span {
+      font-size: .78rem; font-weight: 700; padding: .35rem .75rem; border-radius: 999px;
+      background: var(--bp-surface); color: var(--bp-heading); border: 1px solid var(--bp-border);
+    }
+
+    /* CONTACT */
+    .contact-band {
+      position: relative; overflow: hidden; color: #fff; padding: 96px 0;
+      background:
+        radial-gradient(600px 360px at 100% 0%, rgba(240,165,0,.2), transparent 65%),
+        linear-gradient(150deg, var(--bp-navy), var(--bp-navy-md));
+    }
+    .contact-band h2 { color: #fff; }
+    .contact-band .contact-text p { color: rgba(255,255,255,.78); max-width: 46ch; }
+    .recap {
+      padding: 1.5rem; border-radius: 18px; background: rgba(255,255,255,.08);
+      border: 1px solid rgba(255,255,255,.16);
+    }
+    .recap ul { list-style: none; padding: 0; margin: .9rem 0 0; display: grid; gap: .8rem; }
+    .recap li { display: flex; gap: .8rem; align-items: center; color: rgba(255,255,255,.88); font-size: .95rem; }
+    .recap li::before {
+      content: "✓"; display: grid; place-items: center; flex: 0 0 22px; height: 22px; border-radius: 50%;
+      background: var(--bp-orange); color: #0B1A40; font-size: .7rem; font-weight: 800;
+    }
+    .form-card {
+      padding: clamp(1.4rem, 4vw, 2.4rem); border-radius: 24px;
+      background: var(--bp-card); color: var(--bp-body); border: 1px solid var(--bp-border);
+      box-shadow: 0 40px 70px -30px rgba(0,0,0,.65);
+    }
+    .form-card .form-label { font-size: .86rem; font-weight: 600; margin-bottom: .4rem; color: var(--bp-body); }
+    .form-card .form-control, .form-card .form-select {
+      padding: .72rem 1rem; border-radius: 12px; font-size: .95rem;
+      background-color: var(--bp-bg); color: var(--bp-body); border: 1px solid var(--bp-border);
+    }
+    .form-card .form-control::placeholder { color: var(--bp-muted); opacity: .75; }
+    .form-card .form-control:focus, .form-card .form-select:focus { border-color: var(--bp-orange); box-shadow: 0 0 0 4px rgba(243,150,65,.22); }
+    .req { color: var(--bp-orange); }
+    .microtext { font-size: .8rem; color: var(--bp-muted); }
+    .microtext a { color: inherit; }
+    .form-success { display: none; text-align: center; padding: 2rem 0; }
+    .form-success.show { display: block; }
+    .form-success i { font-size: 2.6rem; color: #22a06b; }
+
+    /* FOOTER */
+    .bp-footer { background: var(--bp-dark); color: rgba(255,255,255,.65); padding: 40px 0; font-size: .88rem; }
+    .bp-footer a { color: rgba(255,255,255,.8); text-decoration: none; }
+    .bp-footer a:hover { color: var(--bp-orange-hover); }
+
+    /* MOBILE : barre d'onglets façon appli */
+    .bp-tabbar { display: none; }
+    @media (max-width: 991.98px) {
+      :root { --bp-header-h: 64px; }
+      .bp-nav, .bp-switch { display: none; }
+      .bp-logo img { height: 34px; }
+      .section { padding: 64px 0; }
+      .hero { padding: 48px 0 90px; }
+      body { padding-bottom: 76px; }
+      .bp-tabbar {
+        display: flex; position: fixed; left: 10px; right: 10px; bottom: 10px; z-index: 1030;
+        background: rgba(0,32,96,.97); backdrop-filter: blur(12px); border-radius: 22px;
+        padding: 6px; box-shadow: 0 12px 30px -8px rgba(0,0,0,.45);
+        padding-bottom: calc(6px + env(safe-area-inset-bottom));
+      }
+      .bp-tabbar a {
+        flex: 1; display: flex; flex-direction: column; align-items: center; gap: 2px;
+        color: rgba(255,255,255,.6); text-decoration: none; font-size: .68rem; font-weight: 600;
+        padding: .45rem 0; border-radius: 16px;
+      }
+      .bp-tabbar a i { font-size: 1.2rem; }
+      .bp-tabbar a.active { color: #fff; background: rgba(255,255,255,.1); }
+      .bp-tabbar a.active i { color: var(--bp-orange); }
+      /* Secteurs : cartes qui se balaient (swipe) */
+      .sectors { height: auto; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; margin: 0 -12px; padding-inline: 12px; scrollbar-width: none; }
+      .sectors::-webkit-scrollbar { display: none; }
+      .sector, .sector.is-open { flex: 0 0 82%; min-height: 400px; scroll-snap-align: center; display: flex; flex-direction: column; }
+      .sector .sector-toggle { position: relative; flex: 1; cursor: default; }
+      .sector .sector-body { opacity: 1; visibility: visible; transform: none; }
+      .sector-plus { display: none; }
+      .swipe-hint { display: flex !important; }
+    }
+    .swipe-hint { display: none; align-items: center; gap: .4rem; font-size: .82rem; color: var(--bp-muted); margin-top: .75rem; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <a class="visually-hidden-focusable position-absolute top-0 start-0 m-2 btn btn-bp" href="#contenu">Aller au contenu</a>
+
+  <!-- HEADER -->
+  <header class="bp-header">
+    <div class="container">
+      <a class="bp-logo" href="./index.html" aria-label="Business Partners – accueil">
+        <img src="./assets/img/logo-blanc.svg" alt="Business Partners" width="180" height="42">
+      </a>
+
+      <nav class="bp-nav" aria-label="Navigation de la page">
+        <a href="#accueil" data-nav="accueil">Accueil</a>
+        <a href="#levier" data-nav="levier">Vos atouts</a>
+        <a href="#secteurs" data-nav="secteurs">Secteurs</a>
+        <a href="#relation" data-nav="relation">Relation</a>
+        <a href="#fonctionnement" data-nav="fonctionnement">Partenariat</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="bp-switch" role="group" aria-label="Profil">
+        <a href="./index.html">Je suis client</a>
+        <a href="./partenaires.html" aria-current="page">Je suis partenaire</a>
+      </div>
+
+      <button class="icon-btn ms-auto ms-lg-0" type="button" id="themeToggle" aria-label="Activer le mode sombre">
+        <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+      </button>
+      <button class="icon-btn d-lg-none" type="button" id="menuBtn" aria-controls="menuLateral" aria-expanded="false" aria-label="Ouvrir le menu">
+        <i class="bi bi-list" aria-hidden="true"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu latéral (mobile) -->
+  <div class="menu-fond" data-close></div>
+  <div class="offcanvas offcanvas-end bp-menu" tabindex="-1" id="menuLateral" aria-labelledby="menuLateralTitre">
+    <div class="offcanvas-header">
+      <img src="./assets/img/logo-blanc.svg" alt="" height="34" id="menuLateralTitre">
+      <button type="button" class="btn-close btn-close-white" data-close aria-label="Fermer"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <nav class="nav flex-column" aria-label="Menu mobile">
+        <a class="nav-link" href="#accueil" data-nav="accueil">Accueil</a>
+        <a class="nav-link" href="#levier" data-nav="levier">Vos atouts</a>
+        <a class="nav-link" href="#secteurs" data-nav="secteurs">Secteurs</a>
+        <a class="nav-link" href="#relation" data-nav="relation">Relation partenaire</a>
+        <a class="nav-link" href="#fonctionnement" data-nav="fonctionnement">Fonctionnement</a>
+        <a class="nav-link" href="#contact" data-nav="contact">Contact</a>
+      </nav>
+      <div class="mt-auto pt-4 d-grid gap-2">
+        <a class="btn btn-ghost" href="./index.html">Je suis client</a>
+        <a class="btn btn-bp" href="#contact">Devenir partenaire</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="contenu">
+
+    <!-- 01 — ACCUEIL / PARTENAIRES -->
+    <section class="hero" id="accueil" aria-labelledby="titre-page">
+      <div class="hero-grid" aria-hidden="true"></div>
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+
+      <div class="container position-relative">
+        <nav aria-label="Fil d'Ariane">
+          <ol class="breadcrumb mb-4">
+            <li class="breadcrumb-item"><a href="./index.html">Accueil</a></li>
+            <li class="breadcrumb-item active" aria-current="page">Partenaires</li>
+          </ol>
+        </nav>
+
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-6">
+            <p class="eyebrow"><strong>Financement locatif pour fournisseurs</strong></p>
+            <h1 id="titre-page">Développez vos ventes avec une <span class="accent">solution de financement</span> adaptée.</h1>
+            <p class="lead mt-4">Proposez à vos clients une alternative à l’achat immédiat de leurs équipements professionnels.</p>
+            <p>Business Partners accompagne les fournisseurs et distributeurs dans le <strong>financement locatif</strong>, avec des solutions étudiées selon les besoins de leurs clients et les caractéristiques de chaque projet.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a href="#contact" class="btn btn-bp">Devenir partenaire <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i></a>
+              <a href="#fonctionnement" class="btn btn-ghost">Comment ça marche</a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 d-none d-lg-block">
+            <div class="hero-photos" aria-hidden="true">
+              <span class="hp-frame"></span>
+              <figure class="hp-main" id="heroPhotos">
+                <img src="./assets/img/secteurs/logistique.jpg" alt="" class="is-on" data-label="Logistique">
+                <img src="./assets/img/secteurs/robotique.jpg" alt="" data-label="Robotique">
+                <img src="./assets/img/secteurs/sante-defibrillateurs.jpg" alt="" data-label="Santé &amp; Défibrillateurs">
+                <img src="./assets/img/secteurs/informatique.jpg" alt="" data-label="Informatique">
+                <figcaption class="hp-caption">
+                  <span><small>Secteur</small><strong id="heroLabel">Logistique</strong></span>
+                  <span class="hp-dots"><i class="on"></i><i></i><i></i><i></i></span>
+                </figcaption>
+              </figure>
+              <figure class="hp-small"><img src="./assets/img/secteurs/robotique.jpg" alt="" id="heroNext"></figure>
+              <p class="hp-note"><strong>Vous vendez l’équipement.</strong>Nous étudions le financement pour votre client.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <svg class="hero-wave" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0,40 C360,80 1080,0 1440,30 L1440,60 L0,60 Z"/>
+      </svg>
+    </section>
+
+    <!-- 02 — LEVIER COMMERCIAL -->
+    <section class="section" id="levier" aria-labelledby="titre-levier">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-end mb-5">
+          <div class="col-lg-6">
+            <p class="eyebrow">Levier commercial</p>
+            <h2 id="titre-levier">Faites du financement un levier commercial.</h2>
+          </div>
+          <div class="col-lg-6">
+            <p class="section-intro">Le financement d’un équipement peut jouer un rôle déterminant dans la décision de vos clients. En intégrant une solution locative à votre offre, vous leur proposez une autre manière de concrétiser leurs projets.</p>
+          </div>
+        </div>
+
+        <div class="highlight-panel mb-5">
+          <p class="mb-0">Cette possibilité de <strong>financement des ventes</strong> vous permet d’enrichir votre proposition commerciale tout en restant concentré sur votre cœur de métier : la vente et la fourniture d’équipements professionnels.</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <article class="bp-card">
+              <div class="bp-icon orange" aria-hidden="true"><i class="bi bi-check2-circle"></i></div>
+              <h3>Facilitez la concrétisation des projets</h3>
+              <p>Présentez une alternative à l’achat immédiat lorsque le budget constitue un frein à la décision.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="bp-card">
+              <div class="bp-icon" aria-hidden="true"><i class="bi bi-graph-up-arrow"></i></div>
+              <h3>Développez vos opportunités commerciales</h3>
+              <p>Intégrez le financement à vos échanges pour accompagner davantage de projets d’équipement.</p>
+            </article>
+          </div>
+          <div class="col-md-4">
+            <article class="bp-card">
+              <div class="bp-icon" aria-hidden="true"><i class="bi bi-puzzle"></i></div>
+              <h3>Complétez votre offre</h3>
+              <p>Associez votre expertise produit à une <strong>solution de financement pour vos clients</strong>, portée par un professionnel de la location.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 — SECTEURS -->
+    <section class="section section-alt" id="secteurs" aria-labelledby="titre-secteurs">
+      <div class="container">
+        <p class="eyebrow">Secteurs d’activité</p>
+        <h2 id="titre-secteurs">Des partenariats dans vos secteurs d’activité.</h2>
+        <p class="section-intro text-muted-bp mb-5">Vous commercialisez des équipements professionnels ? Business Partners développe des collaborations et un <strong>leasing pour fournisseurs</strong> et distributeurs dans quatre domaines d’activité.</p>
+
+        <div class="sectors" id="sectors">
+          <article class="sector is-open" style="--c: var(--sec-logistique)">
+            <img class="sector-img" src="./assets/img/secteurs/logistique.jpg" alt="" loading="lazy">
+            <button class="sector-toggle" type="button" aria-expanded="true" aria-controls="sec-logistique">
+              <span class="sector-badge" aria-hidden="true"><i class="bi bi-truck"></i></span>
+              <span class="sector-plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              <h3>Logistique</h3>
+            </button>
+            <div class="sector-body" id="sec-logistique">
+              <p>Accompagnez les projets d’équipement de vos clients dans leurs activités logistiques grâce à une solution locative adaptée aux matériels éligibles.</p>
+              <a class="sector-link" href="./index.html#secteurs">Explorer le secteur <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="sector" style="--c: var(--sec-robotique)">
+            <img class="sector-img" src="./assets/img/secteurs/robotique.jpg" alt="" loading="lazy">
+            <button class="sector-toggle" type="button" aria-expanded="false" aria-controls="sec-robotique">
+              <span class="sector-badge" aria-hidden="true"><i class="bi bi-robot"></i></span>
+              <span class="sector-plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              <h3>Robotique</h3>
+            </button>
+            <div class="sector-body" id="sec-robotique">
+              <p>Intégrez le financement locatif à vos propositions d’équipements robotisés pour accompagner les projets d’automatisation.</p>
+              <a class="sector-link" href="./index.html#secteurs">Explorer le secteur <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="sector" style="--c: var(--sec-sante)">
+            <img class="sector-img" src="./assets/img/secteurs/sante-defibrillateurs.jpg" alt="" loading="lazy">
+            <button class="sector-toggle" type="button" aria-expanded="false" aria-controls="sec-sante">
+              <span class="sector-badge" aria-hidden="true"><i class="bi bi-heart-pulse"></i></span>
+              <span class="sector-plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              <h3>Santé &amp; Défibrillateurs</h3>
+            </button>
+            <div class="sector-body" id="sec-sante">
+              <p>Proposez une solution de financement pour les défibrillateurs et équipements associés, avec des prestations complémentaires selon les offres.</p>
+              <a class="sector-link" href="./index.html#secteurs">Explorer le secteur <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+
+          <article class="sector" style="--c: var(--sec-info)">
+            <img class="sector-img" src="./assets/img/secteurs/informatique.jpg" alt="" loading="lazy">
+            <button class="sector-toggle" type="button" aria-expanded="false" aria-controls="sec-info">
+              <span class="sector-badge" aria-hidden="true"><i class="bi bi-pc-display"></i></span>
+              <span class="sector-plus" aria-hidden="true"><i class="bi bi-plus-lg"></i></span>
+              <h3>Informatique</h3>
+            </button>
+            <div class="sector-body" id="sec-info">
+              <p>Accompagnez la commercialisation de vos équipements informatiques professionnels en intégrant une possibilité de location.</p>
+              <a class="sector-link" href="./index.html#secteurs">Explorer le secteur <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </article>
+        </div>
+        <p class="swipe-hint" aria-hidden="true"><i class="bi bi-hand-index"></i> Faites glisser pour voir les autres secteurs</p>
+      </div>
+    </section>
+
+    <!-- 04 — RELATION PARTENAIRE -->
+    <section class="section" id="relation" aria-labelledby="titre-relation">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-5">
+            <p class="eyebrow">Relation partenaire</p>
+            <h2 id="titre-relation">Une relation de proximité, construite dans la durée.</h2>
+            <p class="mt-4">Chez Business Partners, nous privilégions une relation de travail fondée sur les échanges, la connaissance de votre activité et la continuité de nos collaborations.</p>
+            <p class="text-muted-bp">Nos interlocuteurs dédiés vous accompagnent dans le traitement des projets, en tenant compte des particularités de votre activité.</p>
+          </div>
+          <div class="col-lg-7">
+            <div class="row g-4">
+              <div class="col-sm-6">
+                <article class="bp-card">
+                  <div class="bp-icon" aria-hidden="true"><i class="bi bi-chat-square-heart"></i></div>
+                  <h3>Une collaboration de proximité</h3>
+                  <p>Une relation professionnelle qui favorise la compréhension de vos besoins et de ceux de vos clients.</p>
+                </article>
+              </div>
+              <div class="col-sm-6 mt-sm-5">
+                <article class="bp-card">
+                  <div class="bp-icon orange" aria-hidden="true"><i class="bi bi-award"></i></div>
+                  <h3>Une expérience du financement professionnel</h3>
+                  <p>Un savoir-faire développé au fil des années dans la mise en place de solutions locatives pour les équipements professionnels.</p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 — FONCTIONNEMENT DU PARTENARIAT -->
+    <section class="section section-alt" id="fonctionnement" aria-labelledby="titre-fonctionnement">
+      <div class="container">
+        <div class="text-lg-center mx-lg-auto" style="max-width:760px">
+          <p class="eyebrow">Fonctionnement</p>
+          <h2 id="titre-fonctionnement">Une collaboration qui s’adapte à votre fonctionnement.</h2>
+          <p class="text-muted-bp mt-3 mb-5">Chaque partenaire possède sa propre organisation commerciale. Notre <strong>partenariat en financement locatif</strong> peut prendre différentes formes, selon les projets et les besoins identifiés.</p>
+        </div>
+
+        <div class="row g-4 row-gap-5 mt-2">
+          <div class="col-md-6">
+            <article class="bp-card mode-card">
+              <span class="mode-num" aria-hidden="true">01</span>
+              <h3>Un client avec un besoin spécifique ?</h3>
+              <p>Vous identifiez un besoin d’équipement et transmettez à Business Partners les éléments nécessaires à l’étude du financement. Notre équipe examine la demande et prépare les modalités de location correspondantes.</p>
+              <div class="mode-flow" aria-hidden="true"><span>Vous</span><span>→ Business Partners</span><span>→ Votre client</span></div>
+            </article>
+          </div>
+          <div class="col-md-6">
+            <article class="bp-card mode-card">
+              <span class="mode-num" aria-hidden="true">02</span>
+              <h3>Des opportunités à toute échelle</h3>
+              <p>Lorsqu’un besoin d’équipement est identifié auprès d’une entreprise, Business Partners peut également solliciter un partenaire fournisseur pour répondre à ce projet.</p>
+              <div class="mode-flow" aria-hidden="true"><span>Une entreprise</span><span>→ Business Partners</span><span>→ Vous</span></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 — CONTACT PARTENAIRES -->
+    <section class="contact-band" id="contact" aria-labelledby="titre-contact">
+      <div class="container">
+        <div class="row g-4 g-lg-5 align-items-center">
+          <div class="col-lg-5 contact-text">
+            <p class="eyebrow">Contact partenaires</p>
+            <h2 id="titre-contact">Développons ensemble de nouvelles opportunités.</h2>
+            <p class="mt-3">Vous êtes fournisseur, distributeur ou revendeur d’équipements professionnels ? Présentez-nous votre activité et échangeons avec notre équipe sur les possibilités de collaboration.</p>
+            <div class="recap mt-4">
+              <strong class="text-white"><i class="bi bi-info-circle me-2" aria-hidden="true"></i>Votre demande en bref</strong>
+              <ul>
+                <li>Un interlocuteur dédié</li>
+                <li>Une collaboration adaptée à votre organisation</li>
+                <li>Logistique, robotique, santé, informatique</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="form-card">
+                <form id="partnerForm" action="#" method="post" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label class="form-label" for="nom">Nom et prénom <span class="req" aria-hidden="true">*</span></label>
+                      <input class="form-control" id="nom" name="nom" type="text" autocomplete="name" required aria-describedby="nom-err">
+                      <div class="invalid-feedback" id="nom-err">Veuillez indiquer vos nom et prénom.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="societe">Société <span class="req" aria-hidden="true">*</span></label>
+                      <input class="form-control" id="societe" name="societe" type="text" autocomplete="organization" required aria-describedby="societe-err">
+                      <div class="invalid-feedback" id="societe-err">Veuillez indiquer votre société.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="siren">N° SIREN <span class="req" aria-hidden="true">*</span></label>
+                      <input class="form-control" id="siren" name="siren" type="text" inputmode="numeric" maxlength="11" pattern="[0-9]{3} ?[0-9]{3} ?[0-9]{3}" placeholder="123 456 789" required aria-describedby="siren-err">
+                      <div class="invalid-feedback" id="siren-err">Le SIREN comporte 9 chiffres.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="fonction">Fonction</label>
+                      <input class="form-control" id="fonction" name="fonction" type="text" autocomplete="organization-title">
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="email">E-mail professionnel <span class="req" aria-hidden="true">*</span></label>
+                      <input class="form-control" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-err">
+                      <div class="invalid-feedback" id="email-err">Veuillez saisir une adresse e-mail valide.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label class="form-label" for="tel">Téléphone</label>
+                      <input class="form-control" id="tel" name="telephone" type="tel" autocomplete="tel" pattern="^[0-9 +().-]{6,20}$" aria-describedby="tel-err">
+                      <div class="invalid-feedback" id="tel-err">Le numéro de téléphone semble incorrect.</div>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="secteur">Secteur d’activité <span class="req" aria-hidden="true">*</span></label>
+                      <select class="form-select" id="secteur" name="secteur" required aria-describedby="secteur-err">
+                        <option value="" selected disabled>Choisir…</option>
+                        <option>Logistique</option>
+                        <option>Robotique</option>
+                        <option>Santé &amp; Défibrillateurs</option>
+                        <option>Informatique</option>
+                        <option>Autre</option>
+                      </select>
+                      <div class="invalid-feedback" id="secteur-err">Veuillez choisir un secteur.</div>
+                    </div>
+                    <div class="col-12">
+                      <label class="form-label" for="message">Votre activité et votre demande <span class="req" aria-hidden="true">*</span></label>
+                      <textarea class="form-control" id="message" name="message" rows="4" required aria-describedby="message-err"></textarea>
+                      <div class="invalid-feedback" id="message-err">Veuillez décrire votre activité et votre demande.</div>
+                    </div>
+                    <div class="col-12">
+                      <p class="microtext mb-3"><span class="req">*</span> Champs obligatoires. Les informations transmises servent à traiter votre demande de contact. <a href="./confidentialite.html">Politique de confidentialité</a>.</p>
+                      <button class="btn btn-bp w-100 justify-content-center py-2" type="submit">Devenir partenaire <i class="bi bi-send ms-1" aria-hidden="true"></i></button>
+                    </div>
+                  </div>
+                </form>
+
+                <div class="form-success" id="formSuccess" role="status" aria-live="polite" tabindex="-1">
+                  <i class="bi bi-check-circle-fill" aria-hidden="true"></i>
+                  <h3 class="mt-3">Merci, votre demande est bien envoyée.</h3>
+                  <p class="text-muted-bp mb-0">Notre équipe vous recontacte rapidement pour échanger sur votre activité.</p>
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bp-footer">
+    <div class="container d-flex flex-column flex-md-row gap-3 justify-content-between align-items-md-center">
+      <img src="./assets/img/logo-blanc.svg" alt="Business Partners" height="32">
+      <nav class="d-flex flex-wrap gap-3" aria-label="Liens légaux">
+        <a href="./index.html">Je suis client</a>
+        <a href="./mentions-legales.html">Mentions légales</a>
+        <a href="./confidentialite.html">Confidentialité</a>
+      </nav>
+      <span>© <span id="year">2026</span> Business Partners</span>
+    </div>
+  </footer>
+
+  <!-- BARRE D'ONGLETS MOBILE -->
+  <nav class="bp-tabbar" aria-label="Navigation rapide">
+    <a href="#accueil" data-nav="accueil"><i class="bi bi-house-door" aria-hidden="true"></i>Accueil</a>
+    <a href="#levier" data-nav="levier"><i class="bi bi-lightning-charge" aria-hidden="true"></i>Atouts</a>
+    <a href="#secteurs" data-nav="secteurs"><i class="bi bi-grid" aria-hidden="true"></i>Secteurs</a>
+    <a href="#fonctionnement" data-nav="fonctionnement"><i class="bi bi-diagram-3" aria-hidden="true"></i>Partenariat</a>
+    <a href="#contact" data-nav="contact"><i class="bi bi-envelope" aria-hidden="true"></i>Contact</a>
+  </nav>
+
+  <script>
+  (function () {
+    /* Thème clair / sombre */
+    var root = document.documentElement;
+    var btn = document.getElementById('themeToggle');
+    function paintToggle() {
+      var dark = root.getAttribute('data-bs-theme') === 'dark';
+      btn.innerHTML = dark ? '<i class="bi bi-sun-fill" aria-hidden="true"></i>' : '<i class="bi bi-moon-stars-fill" aria-hidden="true"></i>';
+      btn.setAttribute('aria-label', dark ? 'Activer le mode clair' : 'Activer le mode sombre');
+    }
+    paintToggle();
+    btn.addEventListener('click', function () {
+      var next = root.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-bs-theme', next);
+      try { localStorage.setItem('bp-theme', next); } catch (e) {}
+      paintToggle();
+    });
+
+    /* Lien actif selon la section visible */
+    var links = document.querySelectorAll('[data-nav]');
+    var sections = document.querySelectorAll('main section[id]');
+    function setActive(id) {
+      links.forEach(function (a) { a.classList.toggle('active', a.dataset.nav === id); });
+    }
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) setActive(e.target.id); });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      sections.forEach(function (s) { io.observe(s); });
+    }
+
+    /* Menu latéral (mobile) */
+    var menu = document.getElementById('menuLateral');
+    var menuBtn = document.getElementById('menuBtn');
+    function ouvrirMenu() {
+      menu.classList.add('show');
+      document.documentElement.classList.add('menu-ouvert');
+      menuBtn.setAttribute('aria-expanded', 'true');
+    }
+    function fermerMenu() {
+      menu.classList.remove('show');
+      document.documentElement.classList.remove('menu-ouvert');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
+    menuBtn.addEventListener('click', ouvrirMenu);
+    document.querySelectorAll('[data-close], #menuLateral a').forEach(function (el) {
+      el.addEventListener('click', fermerMenu);
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fermerMenu(); });
+
+    /* Cartes secteurs expansibles (desktop) */
+    var cards = document.querySelectorAll('.sector');
+    var mq = window.matchMedia('(max-width: 991.98px)');
+    function openCard(card) {
+      cards.forEach(function (c) {
+        var on = c === card;
+        c.classList.toggle('is-open', on);
+        c.querySelector('.sector-toggle').setAttribute('aria-expanded', on ? 'true' : 'false');
+      });
+    }
+    cards.forEach(function (card) {
+      var t = card.querySelector('.sector-toggle');
+      t.addEventListener('click', function () { if (!mq.matches) openCard(card); });
+      card.addEventListener('mouseenter', function () { if (!mq.matches && window.matchMedia('(hover: hover)').matches) openCard(card); });
+    });
+
+    /* Formulaire : validation accessible */
+    var form = document.getElementById('partnerForm');
+    var success = document.getElementById('formSuccess');
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var fields = form.querySelectorAll('input, select, textarea');
+      fields.forEach(function (f) { f.setAttribute('aria-invalid', f.checkValidity() ? 'false' : 'true'); });
+      form.classList.add('was-validated');
+      if (!form.checkValidity()) {
+        var first = form.querySelector(':invalid');
+        if (first) first.focus();
+        return;
+      }
+      // envoi du formulaire
+      form.hidden = true;
+      success.classList.add('show');
+      success.focus();
+    });
+
+    /* Photos du hero */
+    var photos = document.querySelectorAll('#heroPhotos img');
+    var label = document.getElementById('heroLabel');
+    var next = document.getElementById('heroNext');
+    var dots = document.querySelectorAll('.hp-dots i');
+    var cur = 0;
+    if (photos.length && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      setInterval(function () {
+        photos[cur].classList.remove('is-on'); dots[cur].classList.remove('on');
+        cur = (cur + 1) % photos.length;
+        photos[cur].classList.add('is-on'); dots[cur].classList.add('on');
+        label.innerHTML = photos[cur].dataset.label;
+        next.style.opacity = 0;
+        setTimeout(function () {
+          next.src = photos[(cur + 1) % photos.length].src;
+          next.style.opacity = 1;
+        }, 400);
+      }, 5000);
+    }
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  })();
+  </script>
+</body>
+</html>

@@ -106,6 +106,7 @@
 
   /* ---------- Formulaire (Web3Forms) ---------- */
   var err = $('#form-error'), okBox = $('#form-success'), submit = form && $('button[type="submit"]', form);
+  var tabs = $('#profil-tabs');
   if (form) {
     form.addEventListener('submit', function (e) {
       e.preventDefault();
@@ -119,7 +120,7 @@
         .then(function (r) { return r.json(); })
         .then(function (d) {
           if (!d.success) throw new Error(d.message || 'Erreur');
-          form.hidden = true; $('#profil-tabs').hidden = true; okBox.hidden = false;
+          form.hidden = true; if (tabs) tabs.hidden = true; okBox.hidden = false;
           form.reset(); setAudience(root.getAttribute('data-audience'));
         })
         .catch(function () {
@@ -130,8 +131,19 @@
     });
     var again = $('#reset-form-btn');
     if (again) again.addEventListener('click', function () {
-      okBox.hidden = true; form.hidden = false; $('#profil-tabs').hidden = false;
+      okBox.hidden = true; form.hidden = false; if (tabs) tabs.hidden = false;
     });
+  }
+
+  /* ---------- Hero : photos en fondu ---------- */
+  var heroImgs = $$('.hero-bg img');
+  if (heroImgs.length > 1 && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+    var h = 0;
+    setInterval(function () {
+      heroImgs[h].classList.remove('on');
+      h = (h + 1) % heroImgs.length;
+      heroImgs[h].classList.add('on');
+    }, 6000);
   }
 
   /* ---------- Footer ---------- */
