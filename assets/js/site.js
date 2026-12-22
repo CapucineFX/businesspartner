@@ -5,8 +5,31 @@
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return [].slice.call((c || document).querySelectorAll(s)); };
 
+  var EN = root.lang === 'en';   // version anglaise (en.html)
+
   /* ---------- Profil client / partenaire ---------- */
   var form = $('#contact-form');
+  // titre et description de la page d'accueil selon le profil (fiches SEO des deux documents)
+  var META = {
+    client: {
+      titre: "Financement d'équipements professionnels | Business Partners",
+      description: "Financez vos équipements professionnels avec Business Partners. Découvrez la location financière, nos secteurs d'intervention et présentez votre projet."
+    },
+    partenaire: {
+      titre: 'Financement locatif pour fournisseurs | Business Partners',
+      description: 'Fournisseurs et distributeurs : développez vos ventes grâce au financement locatif. Découvrez les solutions et l’accompagnement de Business Partners.'
+    }
+  };
+  if (EN) META = {
+    client: {
+      titre: 'Business equipment financing | Business Partners',
+      description: 'Finance your business equipment with Business Partners. Discover equipment leasing, the sectors we cover and tell us about your project.'
+    },
+    partenaire: {
+      titre: 'Lease financing for suppliers | Business Partners',
+      description: 'Suppliers and distributors: grow your sales with lease financing. Discover the solutions and support offered by Business Partners.'
+    }
+  };
   function setAudience(a) {
     root.setAttribute('data-audience', a);
     try { localStorage.setItem('bp-aud', a); } catch (e) {}
@@ -17,8 +40,16 @@
       el.placeholder = el.getAttribute(a === 'client' ? 'data-ph-client' : 'data-ph-partenaire');
     });
     if (form) {
+      // les champs de l'autre profil sont désactivés : ni vérifiés, ni envoyés
+      $$('[data-for] input, [data-for] select, [data-for] textarea', form).forEach(function (el) {
+        el.disabled = el.closest('[data-for]').getAttribute('data-for') !== a;
+      });
       form.elements.profil.value = a;
-      form.elements.subject.value = 'Nouvelle demande Business Partners — ' + a;
+      form.elements.subject.value = (EN ? 'New Business Partners request (EN) — ' : 'Nouvelle demande Business Partners — ') + a;
+    }
+    if (META[a] && document.body.getAttribute('data-page') === 'accueil') {
+      document.title = META[a].titre;
+      var md = $('meta[name="description"]'); if (md) md.setAttribute('content', META[a].description);
     }
     document.dispatchEvent(new CustomEvent('bp:audience', { detail: a }));
   }
@@ -27,7 +58,7 @@
       var before = b.getBoundingClientRect().top;
       setAudience(b.getAttribute('data-aud-set'));
       var delta = b.getBoundingClientRect().top - before;
-      if (delta && b.tagName === 'BUTTON') {
+      if (delta && b.tagName === 'BUTTON' && b.offsetParent) {
         var prevB = root.style.scrollBehavior; root.style.scrollBehavior = 'auto';
         window.scrollBy(0, delta);
         root.style.scrollBehavior = prevB;
@@ -99,8 +130,9 @@
   // pré-remplit le secteur dans le formulaire
   $$('[data-pick-sector]').forEach(function (a) {
     a.addEventListener('click', function () {
-      var sel = $('#secteur');
-      if (sel) sel.value = a.getAttribute('data-pick-sector');
+      $$('select[name="secteur"]').forEach(function (sel) {
+        if (!sel.disabled) sel.value = a.getAttribute('data-pick-sector');
+      });
     });
   });
 
@@ -112,7 +144,7 @@
       e.preventDefault();
       err.classList.remove('show');
       if (!form.checkValidity()) {
-        err.textContent = 'Veuillez renseigner tous les champs obligatoires (*).';
+        err.textContent = EN ? 'Please fill in all required fields (*).' : 'Veuillez renseigner tous les champs obligatoires (*).';
         err.classList.add('show'); form.reportValidity(); return;
       }
       submit.disabled = true;
@@ -124,7 +156,7 @@
           form.reset(); setAudience(root.getAttribute('data-audience'));
         })
         .catch(function () {
-          err.textContent = "L'envoi a échoué. Réessayez dans un instant ou écrivez-nous directement.";
+          err.textContent = EN ? 'Sending failed. Please try again in a moment or email us directly.' : "L'envoi a échoué. Réessayez dans un instant ou écrivez-nous directement.";
           err.classList.add('show');
         })
         .then(function () { submit.disabled = false; });
@@ -133,17 +165,6 @@
     if (again) again.addEventListener('click', function () {
       okBox.hidden = true; form.hidden = false; if (tabs) tabs.hidden = false;
     });
-  }
-
-  /* ---------- Hero : photos en fondu ---------- */
-  var heroImgs = $$('.hero-bg img');
-  if (heroImgs.length > 1 && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
-    var h = 0;
-    setInterval(function () {
-      heroImgs[h].classList.remove('on');
-      h = (h + 1) % heroImgs.length;
-      heroImgs[h].classList.add('on');
-    }, 6000);
   }
 
   /* ---------- Footer ---------- */

@@ -72,6 +72,37 @@
     }
   };
 
+  /* ---------- Version anglaise ----------
+     en.html a <html lang="en"> : les textes du header passent en anglais
+     LANGUE = lien vers l'autre version de la page */
+  var EN = root.lang === 'en';
+  var LANGUE = EN ? { href: './index.html', code: 'FR', titre: 'Version française', hreflang: 'fr' }
+                  : { href: './en.html', code: 'EN', titre: 'English version', hreflang: 'en' };
+  if (EN) MENUS.accueil = {
+    accueil: '#top',
+    profils: 'boutons',
+    cta: '<span data-for="client">Let’s talk about your project</span><span data-for="partenaire">Become a partner</span>',
+    liens: [
+      { href: '#location', spy: 'location', texte: 'Equipment leasing', pour: 'client' },
+      { href: '#levier', spy: 'levier', texte: 'Sales driver', pour: 'partenaire' },
+      { href: '#secteurs', spy: 'secteurs', texte: 'Sectors' },
+      { href: '#pourquoi', spy: 'pourquoi', texte: 'Why us', pour: 'client' },
+      { href: '#relation', spy: 'relation', texte: 'Partnership', pour: 'partenaire' },
+      { href: '#parcours', spy: 'parcours', texte: 'How it works', pour: 'client' },
+      { href: '#fonctionnement', spy: 'fonctionnement', texte: 'How it works', pour: 'partenaire' }
+    ],
+    onglets: [
+      { href: '#top', spy: 'hero', icone: 'house', texte: 'Home' },
+      { href: '#location', spy: 'location', icone: 'stars', texte: 'Solution', pour: 'client' },
+      { href: '#levier', spy: 'levier', icone: 'stars', texte: 'Sales', pour: 'partenaire' },
+      { href: '#secteurs', spy: 'secteurs pourquoi relation', icone: 'grid', texte: 'Sectors' },
+      { href: '#parcours', spy: 'parcours', icone: 'list-ol', texte: 'Steps', pour: 'client' },
+      { href: '#fonctionnement', spy: 'fonctionnement', icone: 'list-ol', texte: 'Steps', pour: 'partenaire' },
+      { href: '#contact', spy: 'contact', icone: 'chat-dots', texte: 'Contact' }
+    ]
+  };
+  function t(fr, en) { return EN ? en : fr; }
+
   var page = document.body.getAttribute('data-page') || 'accueil';
   var menu = MENUS[page] || MENUS.accueil;
 
@@ -89,8 +120,8 @@
   function profils(icones) {
     var ico = function (nom) { return icones ? '<i class="bi bi-' + nom + '" aria-hidden="true"></i> ' : ''; };
     if (menu.profils === 'boutons') {
-      return '<button type="button" data-aud-set="client" aria-pressed="true">' + ico('buildings') + 'Client</button>' +
-             '<button type="button" data-aud-set="partenaire" aria-pressed="false">' + ico('people-fill') + 'Partenaire</button>';
+      return '<button type="button" data-aud-set="client" aria-pressed="true">' + ico('buildings') + t('Client', 'Client') + '</button>' +
+             '<button type="button" data-aud-set="partenaire" aria-pressed="false">' + ico('people-fill') + t('Partenaire', 'Partner') + '</button>';
     }
     return '<a href="./entreprises.html"' + (page === 'entreprises' ? ' aria-current="page"' : '') + '>' + ico('buildings') + 'Client</a>' +
            '<a href="./partenaires.html"' + (page === 'partenaires' ? ' aria-current="page"' : '') + '>' + ico('people-fill') + 'Partenaire</a>';
@@ -99,29 +130,30 @@
   var html =
     '<header class="bp-header" id="bp-header">' +
       '<div class="container bp-header__inner">' +
-        '<a class="brand" href="' + menu.accueil + '" aria-label="Business Partners, accueil">' +
+        '<a class="brand" href="' + menu.accueil + '" aria-label="' + t('Business Partners, accueil', 'Business Partners, home') + '">' +
           '<img class="logo-color" src="./assets/img/logo.svg" alt="Business Partners" width="150" height="43">' +
           '<img class="logo-white" src="./assets/img/logo-blanc.svg" alt="" width="150" height="43" aria-hidden="true">' +
         '</a>' +
-        '<nav aria-label="Navigation principale" class="show-lg"><ul class="bp-nav">' + navDesktop + '</ul></nav>' +
+        '<nav aria-label="' + t('Navigation principale', 'Main navigation') + '" class="show-lg"><ul class="bp-nav">' + navDesktop + '</ul></nav>' +
         '<div class="bp-actions">' +
-          '<div class="aud-switch show-lg" role="group" aria-label="Je suis">' + profils(false) + '</div>' +
-          '<button id="theme-btn" class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Changer de thème">' +
+          '<div class="aud-switch show-lg" role="group" aria-label="' + t('Je suis', 'I am') + '">' + profils(false) + '</div>' +
+          '<a class="lang-btn" href="' + LANGUE.href + '" hreflang="' + LANGUE.hreflang + '" lang="' + LANGUE.hreflang + '" title="' + LANGUE.titre + '" aria-label="' + LANGUE.titre + '">' + LANGUE.code + '</a>' +
+          '<button id="theme-btn" class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="' + t('Changer de thème', 'Switch theme') + '">' +
             '<span class="thumb"><i class="bi bi-moon-stars-fill" aria-hidden="true"></i><i class="bi bi-sun-fill" aria-hidden="true"></i></span>' +
           '</button>' +
           '<a class="btn-header show-lg" href="#contact" data-spy="contact">Contact</a>' +
-          '<button class="nav-toggle" id="burger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="drawer"><i class="bi bi-list" aria-hidden="true"></i></button>' +
+          '<button class="nav-toggle" id="burger" type="button" aria-label="' + t('Ouvrir le menu', 'Open menu') + '" aria-expanded="false" aria-controls="drawer"><i class="bi bi-list" aria-hidden="true"></i></button>' +
         '</div>' +
       '</div>' +
       '<div class="container bp-subbar">' +
-        '<div class="aud-switch" role="group" aria-label="Je suis">' + profils(true) + '</div>' +
+        '<div class="aud-switch" role="group" aria-label="' + t('Je suis', 'I am') + '">' + profils(true) + '</div>' +
       '</div>' +
     '</header>' +
     '<div class="bp-backdrop" data-close></div>' +
     '<aside class="bp-drawer" id="drawer" aria-label="Menu" aria-hidden="true">' +
       '<div class="bp-drawer__head">' +
         '<span>Menu</span>' +
-        '<button type="button" class="nav-toggle" data-close aria-label="Fermer le menu"><i class="bi bi-x-lg" aria-hidden="true"></i></button>' +
+        '<button type="button" class="nav-toggle" data-close aria-label="' + t('Fermer le menu', 'Close menu') + '"><i class="bi bi-x-lg" aria-hidden="true"></i></button>' +
       '</div>' +
       '<nav aria-label="Menu mobile">' + navMobile + '</nav>' +
       '<a class="btn-bp" href="#contact">' + menu.cta + ' <i class="bi bi-arrow-right" aria-hidden="true"></i></a>' +
@@ -135,7 +167,7 @@
   var onglets = menu.onglets.map(function (o) {
     return '<a href="' + o.href + '"' + pour(o) + ' data-spy="' + o.spy + '"><i class="bi bi-' + o.icone + '" aria-hidden="true"></i><span>' + o.texte + '</span></a>';
   }).join('');
-  document.body.insertAdjacentHTML('beforeend', '<nav class="tabbar" aria-label="Navigation rapide">' + onglets + '</nav>');
+  document.body.insertAdjacentHTML('beforeend', '<nav class="tabbar" aria-label="' + t('Navigation rapide', 'Quick navigation') + '">' + onglets + '</nav>');
 
   /* ---------- Thème clair / sombre ---------- */
   var themeBtn = $('#theme-btn');
@@ -144,7 +176,7 @@
     try { localStorage.setItem('bp-theme', t); } catch (e) {}
     if (themeBtn) {
       themeBtn.setAttribute('aria-checked', String(t === 'light'));
-      themeBtn.setAttribute('aria-label', t === 'dark' ? 'Passer en mode clair' : 'Passer en mode sombre');
+      themeBtn.setAttribute('aria-label', t === 'dark' ? (EN ? 'Switch to light mode' : 'Passer en mode clair') : (EN ? 'Switch to dark mode' : 'Passer en mode sombre'));
     }
   }
   if (themeBtn) themeBtn.addEventListener('click', function () {
