@@ -34,7 +34,7 @@
       </div>
     </div>
     <div class="hero-media">
-      <figure class="hero-photo hero-in" style="--d:220ms"><img src="./assets/img/handshake-factory1.jpg" alt="Handshake in a workshop between a business owner and an advisor"></figure>
+      <figure class="hero-photo hero-in" style="--d:220ms"><img src="./assets/img/handshake-factory1.jpg" fetchpriority="high" alt="Handshake in a workshop between a business owner and an advisor"></figure>
     </div>
   </div>
   <span class="hero-ligne" aria-hidden="true"></span>
@@ -51,11 +51,11 @@
       </div>
     </div>
     <div class="hero-visual">
-      <div class="mosaic hero-in" style="--d:250ms" aria-hidden="true">
-        <img src="./assets/img/secteurs/robotique.jpg" alt="">
-        <img src="./assets/img/secteurs/logistique.jpg" alt="">
-        <img src="./assets/img/secteurs/informatique.jpg" alt="">
-        <img src="./assets/img/secteurs/sante-defibrillateurs.jpg" alt="">
+      <div class="mosaic hero-in" style="--d:250ms">
+        <img src="./assets/img/secteurs/robotique.jpg" alt="Robotic arm in a production workshop">
+        <img src="./assets/img/secteurs/logistique.jpg" alt="Forklift in a logistics warehouse">
+        <img src="./assets/img/secteurs/informatique.jpg" alt="Computer workstations in an office">
+        <img src="./assets/img/secteurs/sante-defibrillateurs.jpg" alt="Automated external defibrillator (AED) mounted on a wall">
       </div>
     </div>
   </div>
@@ -110,28 +110,28 @@
     <div class="grid cols-4 reveal swipe-m" style="margin-top:1.5rem">
       <div>
         <div class="tile" style="--c: var(--sec-logistique)">
-          <img class="tile-img" src="./assets/img/secteurs/logistique.jpg" alt="" width="597" height="800" loading="lazy">
+          <img class="tile-img" src="./assets/img/secteurs/logistique.jpg" alt="Forklift in a logistics warehouse" width="597" height="800" loading="lazy">
           <span class="num">01</span><h3>Logistics</h3><p>Equipment to support material handling and logistics operations.</p>
           <button type="button" class="tile-btn plus" aria-controls="sp-logistique" aria-expanded="false" aria-label="View the Logistics sector"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
         </div>
       </div>
       <div>
         <div class="tile" style="--c: var(--sec-robotique)">
-          <img class="tile-img" src="./assets/img/secteurs/robotique.jpg" alt="" width="597" height="800" loading="lazy">
+          <img class="tile-img" src="./assets/img/secteurs/robotique.jpg" alt="Robotic arm in a production workshop" width="597" height="800" loading="lazy">
           <span class="num">02</span><h3>Robotics</h3><p>Solutions for robotic equipment and automation.</p>
           <button type="button" class="tile-btn plus" aria-controls="sp-robotique" aria-expanded="false" aria-label="View the Robotics sector"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
         </div>
       </div>
       <div>
         <div class="tile" style="--c: var(--sec-sante)">
-          <img class="tile-img" src="./assets/img/secteurs/sante-defibrillateurs.jpg" alt="" width="597" height="800" loading="lazy">
-          <span class="num">03</span><h3>Health &amp; Defibrillators</h3><p>Equipment for on-site health and safety needs.</p>
-          <button type="button" class="tile-btn plus" aria-controls="sp-sante" aria-expanded="false" aria-label="View the Health &amp; Defibrillators sector"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
+          <img class="tile-img" src="./assets/img/secteurs/sante-defibrillateurs.jpg" alt="Automated external defibrillator (AED) mounted on a wall" width="597" height="800" loading="lazy">
+          <span class="num">03</span><h3>Health</h3><p>Equipment for on-site health and safety needs.</p>
+          <button type="button" class="tile-btn plus" aria-controls="sp-sante" aria-expanded="false" aria-label="View the Health sector"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
         </div>
       </div>
       <div>
         <div class="tile" style="--c: var(--sec-info)">
-          <img class="tile-img" src="./assets/img/secteurs/informatique.jpg" alt="" width="597" height="800" loading="lazy">
+          <img class="tile-img" src="./assets/img/secteurs/informatique.jpg" alt="Computer workstations in an office" width="597" height="800" loading="lazy">
           <span class="num">04</span><h3>IT</h3><p>IT and office equipment for professional use.</p>
           <button type="button" class="tile-btn plus" aria-controls="sp-informatique" aria-expanded="false" aria-label="View the IT sector"><i class="bi bi-plus-lg" aria-hidden="true"></i></button>
         </div>
@@ -170,7 +170,7 @@
       </div>
     </article>
     <article class="sector-panel" id="sp-sante" style="--c: var(--sec-sante)" hidden>
-      <div class="sp-head"><span class="sp-num">03</span><h3 class="sp-title">Health &amp; Defibrillators</h3></div>
+      <div class="sp-head"><span class="sp-num">03</span><h3 class="sp-title">Health</h3></div>
       <div class="sp-body">
         <div class="sp-img"><img src="./assets/img/secteurs/sante-defibrillateurs.jpg" alt="Wall-mounted defibrillator (AED)" loading="lazy"></div>
         <div>
@@ -180,7 +180,7 @@
         <div class="solution">
           <h4>Equipment covered</h4>
           <ul class="check-list"><li>Automated external defibrillators (AED)</li><li>Built-in accessories</li><li>Electrocardiographs (ECG)</li><li>Smoking shelters</li></ul>
-          <a href="#contact" class="btn-bp btn-block" data-pick-sector="Health &amp; Defibrillators">Request a review <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="#contact" class="btn-bp btn-block" data-pick-sector="Health">Request a review <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
         </div>
       </div>
     </article>
@@ -229,9 +229,9 @@
 <!-- Relation partenaire (partenaire) -->
 <section id="relation" class="section-pad bg-alt" data-for="partenaire">
   <div class="container split">
-    <div class="collage reveal" aria-hidden="true">
-      <img src="./assets/img/secteurs/robotique.jpg" alt="" loading="lazy">
-      <img src="./assets/img/secteurs/logistique.jpg" alt="" loading="lazy">
+    <div class="collage reveal">
+      <img src="./assets/img/secteurs/robotique.jpg" alt="Robotic arm in a production workshop" loading="lazy">
+      <img src="./assets/img/secteurs/logistique.jpg" alt="Forklift in a logistics warehouse" loading="lazy">
     </div>
     <div class="reveal">
       <span class="eyebrow">Partner relationship</span>
@@ -296,10 +296,10 @@
     </div>
 
     <div class="contact-card reveal">
-      <div class="contact-visual" aria-hidden="true">
-      <img data-for="client" src="./assets/img/secteurs/logistique.jpg" alt="" loading="lazy">
+      <div class="contact-visual">
+      <img data-for="client" src="./assets/img/secteurs/logistique.jpg" alt="Forklift in a logistics warehouse" loading="lazy">
       <div class="contact-badges" data-for="client" aria-hidden="true"><span><i class="bi bi-chat-dots"></i></span><span><i class="bi bi-file-earmark-check"></i></span><span><i class="bi bi-shield-check"></i></span></div>
-      <img data-for="partenaire" src="./assets/img/secteurs/robotique.jpg" alt="" loading="lazy">
+      <img data-for="partenaire" src="./assets/img/secteurs/robotique.jpg" alt="Robotic arm in a production workshop" loading="lazy">
       <div class="contact-badges" data-for="partenaire" aria-hidden="true"><span><i class="bi bi-people"></i></span><span><i class="bi bi-graph-up-arrow"></i></span><span><i class="bi bi-hand-thumbs-up"></i></span></div>
       </div>
 
@@ -341,11 +341,11 @@
           </div>
           <div class="field" data-for="client">
             <label for="secteur">Business sector</label>
-            <div class="input-ico"><i class="bi bi-grid" aria-hidden="true"></i><select class="bp-field" id="secteur"  name="secteur"><option value="" selected>Select a sector</option><option value="Logistics">Logistics</option><option value="Robotics">Robotics</option><option value="Health &amp; Defibrillators">Health &amp; Defibrillators</option><option value="IT">IT</option><option value="Other">Other</option></select></div>
+            <div class="input-ico"><i class="bi bi-grid" aria-hidden="true"></i><select class="bp-field" id="secteur"  name="secteur"><option value="" selected>Select a sector</option><option value="Logistics">Logistics</option><option value="Robotics">Robotics</option><option value="Health">Health</option><option value="IT">IT</option><option value="Other">Other</option></select></div>
           </div>
           <div class="field full" data-for="partenaire">
             <label for="secteur-p">Business sector <span class="req">*</span></label>
-            <div class="input-ico"><i class="bi bi-grid" aria-hidden="true"></i><select class="bp-field" id="secteur-p"  name="secteur" required><option value="" selected>Select a sector</option><option value="Logistics">Logistics</option><option value="Robotics">Robotics</option><option value="Health &amp; Defibrillators">Health &amp; Defibrillators</option><option value="IT">IT</option><option value="Other">Other</option></select></div>
+            <div class="input-ico"><i class="bi bi-grid" aria-hidden="true"></i><select class="bp-field" id="secteur-p"  name="secteur" required><option value="" selected>Select a sector</option><option value="Logistics">Logistics</option><option value="Robotics">Robotics</option><option value="Health">Health</option><option value="IT">IT</option><option value="Other">Other</option></select></div>
           </div>
           <div class="field full" data-for="client">
             <label for="equipement">Equipment needed <span class="req">*</span></label>
@@ -378,7 +378,7 @@
 </main>
 
 <footer class="site-footer">
-  <div class="container">© <span id="year"></span> Business Partners · Head office in Nanterre · France · EU · United Kingdom · <a href="./mentions-legales.html" hreflang="fr">Legal notice</a> · <a href="./confidentialite.html" hreflang="fr">Privacy</a></div>
+  <div class="container">© <span id="year"></span> Business Partners · Head office in Nanterre · France · EU · United Kingdom · <a href="./mentions-legales.html" hreflang="fr">Legal notice</a> · <a href="./confidentialite.html" hreflang="fr">Privacy</a> · <a href="./index.html" hreflang="fr" lang="fr">Version française</a></div>
 </footer>
 
 <script src="./assets/js/header.js"></script>
