@@ -54,8 +54,8 @@
 
   /* FR | EN : la langue de la page est allumée, l'autre mène à l'autre version */
   var langues = '<div class="lang-switch" role="group" aria-label="' + T.langue + '">' +
-    '<a href="./index.html" hreflang="fr" lang="fr"' + (EN ? '' : ' aria-current="true"') + ' title="Version française">FR</a>' +
-    '<a href="./en.html" hreflang="en" lang="en"' + (EN ? ' aria-current="true"' : '') + ' title="English version">EN</a>' +
+    '<a href="./index.html" hreflang="fr" lang="fr"' + (EN ? '' : ' aria-current="true"') + ' title="Version française">🇫🇷 FR</a>' +
+    '<a href="./en.html" hreflang="en" lang="en"' + (EN ? ' aria-current="true"' : '') + ' title="English version">🇬🇧 EN</a>' +
   '</div>';
 
   var nav = LIENS.map(function (l, i) {
