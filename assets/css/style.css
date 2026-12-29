@@ -36,8 +36,6 @@
 .bi-stars::before { content: "\f589"; }
 .bi-sun-fill::before { content: "\f5a1"; }
 .bi-telephone::before { content: "\f5c1"; }
-.bi-clock-history::before { content: "\f292"; }
-.bi-cookie::before { content: "\f6ee"; }
 .bi-hdd-network::before { content: "\f40d"; }
 .bi-palette::before { content: "\f4b1"; }
 
@@ -437,6 +435,22 @@ select.bp-field { appearance: none; background-image: linear-gradient(45deg, tra
 .hero--page { padding: clamp(3rem, 6vw, 4.5rem) 0 clamp(6rem, 9vw, 7.5rem); }
 .legal { margin-top: 1.8rem; }
 .legal a { font-weight: 600; }
+.politique { --c: var(--accent); display: grid; gap: 2.5rem; align-items: start; }
+@media (min-width: 992px) {
+  .politique { grid-template-columns: 290px 1fr; }
+}
+.sommaire { position: sticky; top: calc(var(--bp-header-h) + 24px); padding-left: 1.2rem; border-left: 3px solid var(--accent); }
+.sommaire p { margin-bottom: .6rem; font-family: var(--font-titre); font-weight: 700; color: var(--bp-heading); }
+.sommaire ol { margin: 0; padding-left: 1.5rem; font-size: .88rem; color: var(--bp-muted); }
+.sommaire a { display: block; padding: .2rem 0; color: var(--bp-muted); }
+.sommaire a:hover { color: var(--accent); }
+.articles { padding: clamp(1.4rem, 4vw, 3rem); border-radius: 22px; background: var(--bp-card); border: 1px solid var(--bp-border); box-shadow: var(--bp-shadow); }
+.article { scroll-margin-top: calc(var(--bp-header-h) + 24px); }
+.article + .article { margin-top: 2rem; padding-top: 2rem; border-top: 1px solid var(--bp-border); }
+.article h2 { font-size: 1.35rem; margin-bottom: 1rem; }
+.article h2 span { display: block; margin-bottom: .4rem; font-family: var(--font); font-size: .74rem; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+.article > :last-child { margin-bottom: 0; }
+.article li { align-items: flex-start; }
 
 /* Footer */
 .site-footer { background: var(--bp-surface); border-top: 1px solid var(--bp-border); color: var(--bp-muted); padding: 1.8rem 0; font-size: .9rem; text-align: center; }
