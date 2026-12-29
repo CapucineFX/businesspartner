@@ -172,7 +172,7 @@ section { scroll-margin-top: calc(var(--bp-header-h) + 8px); }
 [data-bs-theme="dark"] .brand .logo-white { display: block; }
 .bp-nav { display: flex; gap: 2px; list-style: none; margin: 0; padding: 0; }
 .bp-nav a { display: block; white-space: nowrap; padding: .5rem .65rem; color: var(--bp-body); font-size: .82rem; font-weight: 500; border-bottom: 2px solid transparent; border-radius: 8px 8px 0 0; transition: background-color .2s, border-color .2s; }
-.bp-nav a:hover { background: color-mix(in srgb, var(--bp-orange) 16%, transparent); }
+.bp-nav a:hover { background: color-mix(in srgb, var(--bp-blue) 9%, transparent); }
 .bp-nav a.is-active { border-bottom-color: var(--bp-orange); font-weight: 600; }
 .bp-actions { display: flex; align-items: center; gap: 8px; }
 .btn-header { padding: .45rem .95rem; border-radius: 9px; background: var(--btn); color: var(--btn-text); font-size: .82rem; font-weight: 600; white-space: nowrap; }
