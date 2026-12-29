@@ -1,56 +1,89 @@
 <!DOCTYPE html>
-<html lang="fr" data-bs-theme="light">
+<html lang="fr" data-bs-theme="light" data-audience="client">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mentions légales | Business Partners</title>
+  <meta name="description" content="Mentions légales du site Business Partners : éditeur, conception, hébergement et propriété intellectuelle.">
   <meta name="robots" content="noindex, follow">
   <link rel="icon" href="./assets/img/logo.svg" type="image/svg+xml">
   <script src="./assets/js/theme-init.js"></script>
-  <link rel="stylesheet" href="./assets/css/fonts.css">
-  <link rel="stylesheet" href="./assets/vendor/bootstrap/bootstrap.min.css">
-  <link rel="stylesheet" href="./assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
-  <link rel="stylesheet" href="./assets/css/site.css">
+  <link rel="stylesheet" href="./assets/css/style.css">
 </head>
 <body>
-<header class="bp-header" id="bp-header">
-  <div class="container bp-header__inner">
-    <a class="brand" href="./index.html" aria-label="Business Partners, retour à l'accueil">
-      <img class="logo-color" src="./assets/img/logo.svg" alt="Business Partners" width="150" height="43">
-      <img class="logo-white" src="./assets/img/logo-blanc.svg" alt="" width="150" height="43" aria-hidden="true">
-    </a>
-    <div class="bp-actions">
-      <button id="theme-btn" class="theme-switch" type="button" role="switch" aria-checked="false" aria-label="Changer de thème">
-        <span class="thumb"><i class="bi bi-moon-stars-fill" aria-hidden="true"></i><i class="bi bi-sun-fill" aria-hidden="true"></i></span>
-      </button>
-      <a class="btn-header" href="./index.html#contact">Contact</a>
+  <div id="header"></div>
+
+  <main>
+    <section class="hero hero--page">
+      <div class="container">
+        <p class="eyebrow hero-in">Informations légales</p>
+        <h1 class="hero-in">Mentions légales</h1>
+        <p class="lead-text hero-in">Éditeur, conception, hébergement et propriété intellectuelle du site Business Partners.</p>
+      </div>
+      <span class="hero-ligne" aria-hidden="true"></span>
+    </section>
+
+    <section class="section-pad bg-alt">
+      <div class="container">
+        <span class="eyebrow">Le site</span>
+        <h2 class="section-title">Qui édite et réalise <span class="hl">ce site.</span></h2>
+        <div class="grid cols-2 legal">
+          <div class="card-bp">
+            <div class="ico"><i class="bi bi-building" aria-hidden="true"></i></div>
+            <h3>Éditeur du site</h3>
+            <p>Business Partners, SAS au capital de 200&nbsp;000&nbsp;€<br>
+            11 avenue de l'Île Saint-Martin, 92000 Nanterre<br>
+            RCS Nanterre 393&nbsp;313&nbsp;697<br>
+            SIRET 393&nbsp;313&nbsp;697&nbsp;00079<br>
+            TVA FR26393313697<br>
+            Téléphone&nbsp;: <a href="tel:+33156837950">01&nbsp;56&nbsp;83&nbsp;79&nbsp;50</a><br>
+            E-mail&nbsp;: <a href="mailto:mail@business-partners.fr">mail@business-partners.fr</a><br>
+            Directeur de la publication&nbsp;: Business Partners</p>
+          </div>
+          <div class="card-bp">
+            <div class="ico"><i class="bi bi-palette" aria-hidden="true"></i></div>
+            <h3>Conception et réalisation</h3>
+            <p>Capucine Fauroux, entrepreneur individuel (EI)<br>
+            Maisons-Laffitte (Yvelines)<br>
+            RCS Versailles 928&nbsp;880&nbsp;079<br>
+            SIRET 928&nbsp;880&nbsp;079&nbsp;00019<br>
+            TVA FR96928880079</p>
+          </div>
+          <div class="card-bp">
+            <div class="ico"><i class="bi bi-hdd-network" aria-hidden="true"></i></div>
+            <h3>Hébergement</h3>
+            <p>Jonathan Turpin<br>
+            3 rue Uriane Sorriaux, 62220 Carvin, France</p>
+          </div>
+          <div class="card-bp">
+            <div class="ico"><i class="bi bi-shield-check" aria-hidden="true"></i></div>
+            <h3>Propriété intellectuelle</h3>
+            <p>L'ensemble des contenus de ce site (textes, logos, visuels) est la propriété de Business Partners, sauf mention contraire. Toute reproduction sans autorisation écrite est interdite.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-pad">
+      <div class="container">
+        <span class="eyebrow">Données personnelles</span>
+        <h2 class="section-title">Vos informations, <span class="hl">en toute transparence.</span></h2>
+        <p class="location-lead">Les informations transmises servent à <strong>traiter votre demande de contact</strong>.</p>
+        <p class="section-sub">Le détail figure dans notre politique de confidentialité.</p>
+        <div class="hero-ctas">
+          <a href="./confidentialite.html" class="btn-bp">Politique de confidentialité <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+          <a href="./index.html" class="btn-ghost">Retour à l'accueil</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      © <span id="year"></span> Business Partners · <a href="./mentions-legales.html">Mentions légales</a> · <a href="./confidentialite.html">Confidentialité</a>
     </div>
-  </div>
-</header>
-<main class="section-pad">
-  <div class="container" style="max-width:820px">
-    <h1 class="section-title">Mentions légales</h1>
-    <!-- À compléter : remplacez chaque [crochet] par l'information réelle. -->
-    <h2 class="h4 mt-4">Éditeur du site</h2>
-    <p>[Raison sociale exacte], [forme juridique] au capital de [montant] €<br>
-    Siège social&nbsp;: [adresse complète], Nanterre<br>
-    RCS [ville] [numéro] · SIRET [numéro] · TVA intracommunautaire [numéro]<br>
-    Téléphone&nbsp;: [numéro] · E-mail&nbsp;: [adresse de contact]<br>
-    Directeur de la publication&nbsp;: [nom et fonction]</p>
-    <h2 class="h4 mt-4">Hébergement</h2>
-    <p>[Nom de l'hébergeur], [adresse], [téléphone]</p>
-    <h2 class="h4 mt-4">Activité réglementée</h2>
-    <p>[Le cas échéant&nbsp;: statut, agrément ou immatriculation, autorité de contrôle. À confirmer avec votre conseil.]</p>
-    <h2 class="h4 mt-4">Propriété intellectuelle</h2>
-    <p>L'ensemble des contenus de ce site (textes, logos, visuels) est la propriété de [raison sociale], sauf mention contraire. Toute reproduction sans autorisation écrite est interdite.</p>
-    <h2 class="h4 mt-4">Données personnelles</h2>
-    <p>Voir notre <a href="./confidentialite.html">politique de confidentialité</a>.</p>
-    <p class="mt-5"><a href="./index.html">← Retour à l'accueil</a></p>
-  </div>
-</main>
-<footer class="site-footer">
-  <div class="container">© <span id="year">2026</span> Business Partners · <a href="./mentions-legales.html">Mentions légales</a> · <a href="./confidentialite.html">Confidentialité</a></div>
-</footer>
-<script src="./assets/js/header.js"></script>
+  </footer>
+
+  <script src="./assets/js/header.js"></script>
 </body>
 </html>

@@ -1,11 +1,15 @@
-/* Thème et profil enregistrés, appliqués avant l'affichage */
 (function () {
-  var r = document.documentElement, t, a;
-  try { t = localStorage.getItem('bp-theme'); a = localStorage.getItem('bp-aud'); } catch (e) {}
-  if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
-  if (location.hash === '#partenaire') a = 'partenaire';
-  if (location.hash === '#client') a = 'client';
-  r.setAttribute('data-bs-theme', t);
-  if (r.hasAttribute('data-audience')) r.setAttribute('data-audience', a === 'partenaire' ? 'partenaire' : 'client');
-  r.classList.add('js');
+  const root = document.documentElement;
+  const sombre = matchMedia('(prefers-color-scheme: dark)').matches;
+  let theme, profil;
+  try {
+    theme = localStorage.getItem('bp-theme');
+    profil = localStorage.getItem('bp-aud');
+  } catch (e) {}
+
+  if (location.hash === '#client' || location.hash === '#partenaire') profil = location.hash.slice(1);
+
+  root.dataset.bsTheme = theme || (sombre ? 'dark' : 'light');
+  root.dataset.audience = profil === 'partenaire' ? 'partenaire' : 'client';
+  root.classList.add('js');
 })();
