@@ -462,7 +462,7 @@ select.bp-field { appearance: none; background-image: linear-gradient(45deg, tra
 .footer-cols img { display: block; margin-bottom: .8rem; }
 .site-footer .footer-titre { margin-bottom: .3rem; font-family: var(--font-titre); font-weight: 600; color: #fff; }
 .footer-bas { margin-top: .9rem; font-size: 0.8.rem; font-family: var(--font); color: rgba(255, 255, 255, 0.317) }
-.p-slogan{ font-family: var(--font); font-weight: 200; font-size: 0.9rem;}
+.p-slogan{ font-family: var(--font); font-weight: 200; font-size: 1rem;}
 @media (min-width: 768px) {
   .footer-cols { grid-template-columns: 2fr 1.3fr 1fr; }
 }
